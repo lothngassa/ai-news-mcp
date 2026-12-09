@@ -12,9 +12,9 @@ An MCP server that gives Claude (Desktop, Code, or any MCP client) safe, read-on
 AI and tech news brief. The brief comes from a pipeline that reads 2,500+ articles from 140+ sources every evening
 and keeps the stories that matter. This server turns that archive into four tools Claude can call.
 
-<img src="docs/demo_card.png" alt="ai-news-mcp: Claude answers questions about two months of AI news by calling four read-only tools" width="100%">
+<a href="https://cdn.jsdelivr.net/gh/lothngassa/ai-news-mcp@ba57f40/docs/video/ai-news-mcp-demo.mp4"><img src="docs/video/preview.webp" alt="Claude answers a question about Nvidia in November 2026 by calling search_stories on the ai-news server" width="100%"></a>
 
-**Demo video (84 s, four real Claude sessions):** [docs/video/ai-news-mcp-demo.mp4](docs/video/ai-news-mcp-demo.mp4). Every word on screen comes from the transcripts in [docs/video/transcripts/](docs/video/transcripts/).
+**[&#9654; Watch the 84-second demo](https://cdn.jsdelivr.net/gh/lothngassa/ai-news-mcp@ba57f40/docs/video/ai-news-mcp-demo.mp4)**: four real Claude sessions. Every word on screen comes from the transcripts in [docs/video/transcripts/](docs/video/transcripts/). The file is also in [docs/video/](docs/video/).
 
 ```text
 You:     Which stories about Nvidia came up in November 2026?
@@ -28,6 +28,8 @@ Claude:  -> get_brief(date="2026-11-10")
          No, the archive has no brief for 2026-11-10. The closest briefs are 2026-11-05, 2026-11-06
          and 2026-11-07. I can pull one of those.
 ```
+
+<img src="docs/demo_card.png" alt="A real answer from the evaluation run: Claude calls week_summary and ranks the most mentioned companies of the week" width="100%">
 
 ## Results
 
