@@ -1,0 +1,33 @@
+{
+  "date": "jeudi 19 novembre 2026",
+  "sujets": [
+    "Anthropic Debuts on Wall Street as a $2 Trillion Company",
+    "Google launches Gemini 4 Neon with Opus 5.5-level coding performance at 25% lower API token prices",
+    "Anthropic’s record US$81.3 billion IPO arms US AI giant for price war with Chinese rivals",
+    "Retail investor enthusiasm for Anthropic IPO to rival SpaceX debut",
+    "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
+    "Introducing Tool Retrieval in the Gemini API",
+    "Gemini on Mac can now use your computer",
+    "How Nvidia Chips Ended Up Within Reach of China’s Military",
+    "‘Most extraordinary virtual world’: critics hail Grand Theft Auto VI as masterpiece",
+    "Für Galaxy S26-Serie: Samsung gibt erste Beta von One UI 9.5 frei"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 103.1,
+    "agents": 32.8,
+    "modeles": 48.4,
+    "fintech": 39.6,
+    "cyber": 54.7,
+    "puces": 109.4,
+    "devtools": 39.6,
+    "regulation": 54.2,
+    "mobile": 64.6,
+    "espace": 31.2,
+    "robotique": 33.3,
+    "opensource": 5.7,
+    "quantique": 4.2
+  },
+  "part_ia": 0.329
+}

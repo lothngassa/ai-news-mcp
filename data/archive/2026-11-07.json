@@ -1,0 +1,28 @@
+{
+  "date": "dimanche 8 novembre 2026",
+  "sujets": [
+    "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
+    "Megaspeed exec was recruited to spy on Nvidia CEO, according to US intelligence memo",
+    "Crusoe sells troubled Wyoming data center project to Google",
+    "OpenAI bugging suspect Alfozan pleads not guilty",
+    "Anthropic secures $3.4 billion generator deal for AI data centers, FT reports"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "puces": 40.2,
+    "mobile": 38.5,
+    "cyber": 30.1,
+    "fintech": 12.8,
+    "financement": 22.3,
+    "agents": 11.7,
+    "devtools": 17.3,
+    "robotique": 21.2,
+    "opensource": 9.5,
+    "regulation": 18.4,
+    "modeles": 29.0,
+    "espace": 12.3,
+    "quantique": 2.8
+  },
+  "part_ia": 0.251
+}

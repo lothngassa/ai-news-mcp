@@ -1,0 +1,28 @@
+{
+  "date": "dimanche 29 novembre 2026",
+  "sujets": [
+    "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "Abu Dhabi airport's new Smart Corridor brings sci-fi travel a step closer",
+    "After months of holding back, Pakistan to send troops to Saudi Arabia amid Houthi attacks",
+    "Cisco, OpenAI Launch Project to Safeguard Agentic AI"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "espace": 14.1,
+    "mobile": 57.9,
+    "regulation": 16.2,
+    "puces": 39.7,
+    "devtools": 12.1,
+    "modeles": 16.8,
+    "agents": 7.4,
+    "financement": 21.5,
+    "robotique": 25.6,
+    "opensource": 6.1,
+    "cyber": 22.2,
+    "quantique": 4.0,
+    "fintech": 13.5
+  },
+  "part_ia": 0.227
+}

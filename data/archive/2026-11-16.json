@@ -1,0 +1,33 @@
+{
+  "date": "lundi 16 novembre 2026",
+  "sujets": [
+    "Trump backs return of ex-Nvidia boss after 'Bring Jensen Back' campaign launched",
+    "How Jensen Huang’s Secret Led to His Downfall at Nvidia",
+    "Microsoft’s Global Outage and Fixes: What We Know",
+    "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+    "Introducing ChatGPT Wallet",
+    "The open-source movement wants Jensen Huang back",
+    "Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back",
+    "US moves to cut China’s remote access to AI chips",
+    "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
+    "Robert Pattinson is Amazon’s first James Bond"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "puces": 58.3,
+    "cyber": 14.6,
+    "opensource": 4.7,
+    "financement": 32.0,
+    "modeles": 20.3,
+    "regulation": 22.9,
+    "robotique": 9.6,
+    "agents": 8.9,
+    "mobile": 22.1,
+    "devtools": 13.9,
+    "espace": 11.1,
+    "fintech": 12.4,
+    "quantique": 1.6
+  },
+  "part_ia": 0.322
+}

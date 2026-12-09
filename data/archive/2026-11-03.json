@@ -1,0 +1,32 @@
+{
+  "date": "mardi 3 novembre 2026",
+  "sujets": [
+    "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+    "OpenAI deepens Abu Dhabi foothold as Sam Altman inks deals spanning energy, government and investment",
+    "Google Will Turn Off Search for Schools That Reject A.I.",
+    "Researchers warned of North Korean hacking tactics years before record $6.3B Binance heist",
+    "ADNOC Signs OpenAI and G42 Deal to Deploy AI Agents Across Energy Operations",
+    "Apple’s latest watchOS beta includes its new always-on Audio Intelligence features",
+    "The latest AI news we announced in October 2026",
+    "¿Cuándo sale “Zelda: Ocarina of Time” para Nintendo Switch 2? Fecha y precios",
+    "The next Elder Scrolls game is officially called Sentinel"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "espace": 23.2,
+    "puces": 73.0,
+    "cyber": 60.2,
+    "fintech": 35.0,
+    "financement": 70.1,
+    "agents": 33.6,
+    "robotique": 33.6,
+    "regulation": 48.4,
+    "modeles": 49.3,
+    "devtools": 39.0,
+    "mobile": 90.8,
+    "opensource": 10.9,
+    "quantique": 4.4
+  },
+  "part_ia": 0.328
+}

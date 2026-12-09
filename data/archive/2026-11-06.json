@@ -1,0 +1,30 @@
+{
+  "date": "vendredi 6 novembre 2026",
+  "sujets": [
+    "Tesla to wind down Cybertruck production as Elon Musk focuses on robotics and AI",
+    "OpenAI launches GPT-6 Cyber with 'Critical' cybersecurity rating",
+    "Anthropic's $1.5 trillion IPO hits resistance as investors balk at valuation",
+    "Activists break into building site of Microsoft datacentre in Amsterdam",
+    "Perplexity launches its own take on AI agents for work",
+    "OpenAI will keep investing in AI data centers despite election results, CFO tells CNBC",
+    "Meta, Google, and TikTok sue California AG over teen social media law"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "cyber": 100.0,
+    "puces": 114.0,
+    "regulation": 76.0,
+    "financement": 69.0,
+    "robotique": 37.0,
+    "agents": 53.0,
+    "devtools": 42.0,
+    "mobile": 87.0,
+    "espace": 49.0,
+    "modeles": 62.0,
+    "fintech": 36.0,
+    "opensource": 24.0,
+    "quantique": 2.0
+  },
+  "part_ia": 0.303
+}

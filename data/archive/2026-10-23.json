@@ -1,0 +1,30 @@
+{
+  "date": "vendredi 23 octobre 2026",
+  "sujets": [
+    "OpenAI working on new $30B raise at $1.25T valuation ahead of IPO",
+    "DeepSeek, MiniMax secure open-source licences days after new China export rules: state media",
+    "OpenAI and Poland’s NASK partner to advance AI safety and security",
+    "Meta delays new business terms after publisher pushback on AI scraping",
+    "Microsoft develops AI tool that can diagnose 'sequentially' like a doctor",
+    "The iPhone Duo should have been an iPad",
+    "Warhound raises $200M to engineer war dogs and arm them with Anduril gear"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 83.0,
+    "puces": 88.0,
+    "cyber": 83.0,
+    "regulation": 54.0,
+    "robotique": 39.0,
+    "agents": 42.0,
+    "fintech": 20.0,
+    "espace": 40.0,
+    "mobile": 134.0,
+    "modeles": 56.0,
+    "devtools": 52.0,
+    "opensource": 23.0,
+    "quantique": 2.0
+  },
+  "part_ia": 0.292
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ai-news": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--directory", "C:/path/to/ai-news-mcp", "ai-news-mcp"],
+      "env": { "AI_NEWS_ARCHIVE_DIR": "C:/path/to/ai-news-mcp/data/archive" }
+    }
+  }
+}

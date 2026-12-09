@@ -1,0 +1,29 @@
+{
+  "date": "dimanche 6 décembre 2026",
+  "sujets": [
+    "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "Apple could build an App Store for AI agents",
+    "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "Dubai brings together 50-plus entities at GITEX 2026 to showcase AI-powered government vision",
+    "Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "puces": 43.0,
+    "robotique": 31.0,
+    "agents": 12.0,
+    "regulation": 31.0,
+    "devtools": 18.0,
+    "modeles": 21.0,
+    "mobile": 54.0,
+    "fintech": 18.0,
+    "cyber": 13.0,
+    "opensource": 5.0,
+    "espace": 11.0,
+    "financement": 22.0,
+    "quantique": 7.0
+  },
+  "part_ia": 0.245
+}

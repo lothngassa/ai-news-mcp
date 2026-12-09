@@ -1,0 +1,29 @@
+{
+  "date": "vendredi 4 décembre 2026",
+  "sujets": [
+    "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+    "Google releases MedGemma 2, open AI model for clinical apps",
+    "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+    "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+    "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 millions de patients exposées"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "puces": 155.4,
+    "agents": 19.5,
+    "financement": 91.5,
+    "regulation": 85.2,
+    "devtools": 27.5,
+    "espace": 39.1,
+    "mobile": 98.6,
+    "cyber": 59.5,
+    "fintech": 63.9,
+    "quantique": 32.0,
+    "robotique": 32.0,
+    "modeles": 48.8,
+    "opensource": 16.9
+  },
+  "part_ia": 0.269
+}

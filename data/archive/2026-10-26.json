@@ -1,0 +1,30 @@
+{
+  "date": "mardi 27 octobre 2026",
+  "sujets": [
+    "OpenAI launches GPT-6.1 Terra at 50% lower API prices",
+    "Microsoft offers to buy out a quarter of its workforce",
+    "Apple rolls out iOS 27.2 with new Siri AI languages and security fixes",
+    "Apple unveils new 14-inch MacBook Pro with M6 chip",
+    "Nvidia, AMD to invest $4 billion in Meta as tech giants deepen AI partnership",
+    "Anthropic's IPO is risky business",
+    "The Key Numbers From Anthropic’s IPO Filing"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 132.0,
+    "cyber": 55.0,
+    "puces": 110.0,
+    "mobile": 139.0,
+    "agents": 41.0,
+    "devtools": 56.0,
+    "modeles": 78.0,
+    "robotique": 34.0,
+    "regulation": 63.0,
+    "espace": 31.0,
+    "opensource": 24.0,
+    "fintech": 34.0,
+    "quantique": 6.0
+  },
+  "part_ia": 0.352
+}

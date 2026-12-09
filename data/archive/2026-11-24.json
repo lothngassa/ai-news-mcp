@@ -1,0 +1,33 @@
+{
+  "date": "mercredi 25 novembre 2026",
+  "sujets": [
+    "Mamdani questions AI economy as Jensen Huang returns to Nvidia – video",
+    "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
+    "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+    "Nvidia’s Jensen Huang says he is in therapy, as comeback rally fades",
+    "OpenAI and Cisco introduce Shirudo",
+    "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
+    "Microsoft declares Code Red after 24-hour outage",
+    "Meta brings its Muse AI assistant directly into Instagram DMs",
+    "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+    "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "puces": 154.5,
+    "regulation": 54.7,
+    "agents": 37.1,
+    "modeles": 34.7,
+    "financement": 69.9,
+    "cyber": 46.8,
+    "robotique": 27.4,
+    "devtools": 33.5,
+    "fintech": 31.0,
+    "mobile": 76.6,
+    "espace": 31.0,
+    "opensource": 7.9,
+    "quantique": 4.9
+  },
+  "part_ia": 0.278
+}

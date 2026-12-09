@@ -1,0 +1,28 @@
+{
+  "date": "samedi 5 décembre 2026",
+  "sujets": [
+    "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing",
+    "Jensen Huang does not recall",
+    "Chinese-linked hackers said to have hacked several U.S. agencies: Report",
+    "Dubai Police use AI to predict new synthetic drugs"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "cyber": 34.0,
+    "fintech": 30.0,
+    "puces": 85.0,
+    "agents": 4.0,
+    "devtools": 24.0,
+    "mobile": 57.0,
+    "modeles": 18.0,
+    "robotique": 24.0,
+    "financement": 23.0,
+    "opensource": 8.0,
+    "regulation": 25.0,
+    "quantique": 14.0,
+    "espace": 15.0
+  },
+  "part_ia": 0.244
+}

@@ -1,0 +1,28 @@
+{
+  "date": "dimanche 1er novembre 2026",
+  "sujets": [
+    "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
+    "OpenAI reportedly lowers funding target for new round",
+    "Saudi Aramco acquires 49% stake in HUMAIN in $2.6bn AI deal with PIF",
+    "DeepSeek unveils AI ‘super agent’ in coding race with OpenAI, Anthropic",
+    "Sam Altman says it’s better for RAM to be in a data center than on your desk"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "fintech": 23.0,
+    "mobile": 57.6,
+    "puces": 42.5,
+    "regulation": 20.5,
+    "espace": 18.1,
+    "financement": 23.9,
+    "agents": 14.2,
+    "cyber": 23.9,
+    "devtools": 20.5,
+    "opensource": 7.8,
+    "robotique": 15.6,
+    "modeles": 32.2,
+    "quantique": 2.4
+  },
+  "part_ia": 0.293
+}

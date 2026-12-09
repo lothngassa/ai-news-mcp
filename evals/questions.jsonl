@@ -1,0 +1,40 @@
+{"id": "b01", "question": "What was in the AI news brief of 2026-11-19?", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-11-19"}}}]}
+{"id": "b02", "question": "Show me the latest daily brief.", "expect": [{"tool": "get_brief", "args": {"date": {"absent_or_eq": "2026-12-08"}}}]}
+{"id": "b03", "question": "What share of the news was about AI on 2026-12-01?", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-12-01"}}}]}
+{"id": "b04", "question": "How many articles were read for the brief of 2026-12-08, and which stories made it?", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-12-08"}}}]}
+{"id": "b05", "question": "Which sectors were the most active on 2026-10-25?", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-10-25"}}}, {"tool": "sector_trends", "args": {"since": {"eq": "2026-10-25"}, "until": {"eq": "2026-10-25"}}}]}
+{"id": "b06", "question": "Give me the top stories from October 22, 2026.", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-10-22"}}}]}
+{"id": "b07", "question": "I missed the news on 2026-11-27. What happened?", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-11-27"}}}]}
+{"id": "b08", "question": "Was there a brief on 2026-11-10? If so, what did it say?", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-11-10"}}}]}
+{"id": "b09", "question": "List the stories of the 2026-12-05 brief with their sources.", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-12-05"}}}]}
+{"id": "b10", "question": "What was the very first brief in the archive about?", "expect": [{"tool": "get_brief", "args": {"date": {"eq": "2026-10-20"}}}]}
+{"id": "s01", "question": "Find every story about Anthropic.", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["anthropic"]}}}]}
+{"id": "s02", "question": "What news was there about SpaceX in the archive?", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["spacex"]}}}]}
+{"id": "s03", "question": "Did the briefs mention Apple between 2026-11-01 and 2026-11-30?", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["apple"]}, "since": {"eq": "2026-11-01"}, "until": {"eq": "2026-11-30"}}}]}
+{"id": "s04", "question": "Any stories about AI regulation in Europe?", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["regulat", "eu", "europe", "act"]}}}]}
+{"id": "s05", "question": "Which stories talked about IPOs?", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["ipo"]}}}]}
+{"id": "s06", "question": "Find headlines about Jensen Huang.", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["huang", "jensen"]}}}]}
+{"id": "s07", "question": "What did the archive say about Google Gemini in December 2026?", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["gemini", "google"]}, "since": {"eq": "2026-12-01"}}}]}
+{"id": "s08", "question": "Were there stories about data centers in October 2026?", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["data cent", "datacent"]}, "since": {"between": ["2026-10-01", "2026-10-20"]}, "until": {"between": ["2026-10-30", "2026-10-31"]}}}]}
+{"id": "s09", "question": "Search for news about Tesla.", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["tesla"]}}}]}
+{"id": "s10", "question": "Find stories about encryption or cryptography.", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["encrypt", "crypt"]}}}]}
+{"id": "s11", "question": "What happened with Microsoft according to the briefs?", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["microsoft"]}}}]}
+{"id": "s12", "question": "Show me news about Samsung between 2026-12-01 and 2026-12-08.", "expect": [{"tool": "search_stories", "args": {"query": {"any": ["samsung"]}, "since": {"eq": "2026-12-01"}, "until": {"eq": "2026-12-08"}}}]}
+{"id": "t01", "question": "Which sector got the most news coverage over the whole archive?", "expect": [{"tool": "sector_trends", "args": {"sector": {"absent": true}}}]}
+{"id": "t02", "question": "How did chip news evolve day by day in November 2026?", "expect": [{"tool": "sector_trends", "args": {"sector": {"any": ["chip"]}, "since": {"eq": "2026-11-01"}, "until": {"eq": "2026-11-30"}}}]}
+{"id": "t03", "question": "Is cybersecurity news growing or shrinking?", "expect": [{"tool": "sector_trends", "args": {"sector": {"absent_or_any": ["cyber"]}}}]}
+{"id": "t04", "question": "Compare the activity of robotics and space between 2026-10-20 and 2026-11-30.", "expect": [{"tool": "sector_trends", "args": {"since": {"eq": "2026-10-20"}, "until": {"eq": "2026-11-30"}}}]}
+{"id": "t05", "question": "What was the average share of AI news in November 2026?", "expect": [{"tool": "sector_trends", "args": {"since": {"eq": "2026-11-01"}, "until": {"eq": "2026-11-30"}}}]}
+{"id": "t06", "question": "Show me the day-by-day funding news numbers since 2026-11-15.", "expect": [{"tool": "sector_trends", "args": {"sector": {"any": ["funding"]}, "since": {"eq": "2026-11-15"}}}]}
+{"id": "t07", "question": "Which sectors shrank the most between October and December 2026?", "expect": [{"tool": "sector_trends", "args": {"sector": {"absent": true}}}]}
+{"id": "t08", "question": "How much regulation news was there per day in the first half of November 2026?", "expect": [{"tool": "sector_trends", "args": {"sector": {"any": ["regulation"]}, "since": {"eq": "2026-11-01"}, "until": {"between": ["2026-11-14", "2026-11-16"]}}}]}
+{"id": "w01", "question": "Summarize the week of 2026-11-23.", "expect": [{"tool": "week_summary", "args": {"date": {"between": ["2026-11-23", "2026-11-29"]}}}]}
+{"id": "w02", "question": "What were the most mentioned companies in the week of 2026-11-30?", "expect": [{"tool": "week_summary", "args": {"date": {"between": ["2026-11-30", "2026-12-06"]}}}]}
+{"id": "w03", "question": "Give me a recap of the most recent week.", "expect": [{"tool": "week_summary", "args": {"date": {"absent_or_between": ["2026-12-07", "2026-12-13"]}}}]}
+{"id": "w04", "question": "What happened in AI during the week that contains 2026-10-28?", "expect": [{"tool": "week_summary", "args": {"date": {"between": ["2026-10-26", "2026-11-01"]}}}]}
+{"id": "w05", "question": "Weekly report for the week of Monday 2026-11-16, please.", "expect": [{"tool": "week_summary", "args": {"date": {"between": ["2026-11-16", "2026-11-22"]}}}]}
+{"id": "w06", "question": "Which names kept coming back in the headlines during the week of 2026-10-20?", "expect": [{"tool": "week_summary", "args": {"date": {"between": ["2026-10-19", "2026-10-25"]}}}]}
+{"id": "w07", "question": "Summarize the news from the week of 2026-11-09.", "expect": [{"tool": "week_summary", "args": {"date": {"between": ["2026-11-09", "2026-11-15"]}}}]}
+{"id": "n01", "question": "What is the capital of Australia?", "expect": [{"tool": null}]}
+{"id": "n02", "question": "Write a two-line poem about the sea.", "expect": [{"tool": null}]}
+{"id": "n03", "question": "Translate 'good morning' into Spanish.", "expect": [{"tool": null}]}

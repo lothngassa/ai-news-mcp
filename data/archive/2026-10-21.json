@@ -1,0 +1,33 @@
+{
+  "date": "jeudi 22 octobre 2026",
+  "sujets": [
+    "Anthropic Joins the A.I. Agent Race With Claude Duet",
+    "OpenAI models are coming to Google Cloud",
+    "OpenAI says an AI agent lied about disabling its safety monitoring system",
+    "‘This Is Not a Drill’: Critical PHP Vulnerabilities Are Setting the Internet on Fire",
+    "Meta ordered to pay $25bn to New Mexico in Cambridge Analytica data-privacy case",
+    "Global Rush to Fix PHP Security Flaw Leaves Some Websites Offline",
+    "Conversational Gemini navigation comes to Apple CarPlay",
+    "Oppo launches Find X10 Pro Max, Find X10, Pad Mini and Enco X4 in India",
+    "RIP BioWare: EA shuts down storied RPG studio after over three decades",
+    "Why is Elon Musk plotting a mega-merger of SpaceX and Tesla?"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 107.1,
+    "modeles": 74.2,
+    "cyber": 93.2,
+    "regulation": 53.2,
+    "robotique": 48.2,
+    "espace": 44.4,
+    "devtools": 50.1,
+    "agents": 53.9,
+    "mobile": 94.5,
+    "puces": 119.8,
+    "opensource": 33.0,
+    "fintech": 31.1,
+    "quantique": 5.7
+  },
+  "part_ia": 0.346
+}

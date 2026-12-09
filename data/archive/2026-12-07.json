@@ -1,0 +1,30 @@
+{
+  "date": "lundi 7 décembre 2026",
+  "sujets": [
+    "Elon Musk’s Tesla and SpaceX end merger talks",
+    "Meta launches AI assistant Muse in EU",
+    "The New York Times is acquiring Letterboxd for $330M",
+    "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "Indian VC YourNest launches $162m deeptech fund",
+    "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "Meta says Australia social media ban hit 1.5 million teen accounts in first year"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "robotique": 36.0,
+    "puces": 118.0,
+    "financement": 143.0,
+    "espace": 50.0,
+    "fintech": 60.0,
+    "modeles": 35.0,
+    "regulation": 64.0,
+    "cyber": 87.0,
+    "opensource": 14.0,
+    "devtools": 35.0,
+    "agents": 47.0,
+    "mobile": 105.0,
+    "quantique": 20.0
+  },
+  "part_ia": 0.289
+}

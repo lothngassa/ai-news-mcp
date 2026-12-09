@@ -1,0 +1,30 @@
+{
+  "date": "jeudi 3 décembre 2026",
+  "sujets": [
+    "Google launches Gemini 4 Live for voice, AI translation",
+    "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+    "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+    "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+    "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 107.0,
+    "cyber": 72.0,
+    "puces": 173.0,
+    "mobile": 122.0,
+    "agents": 35.0,
+    "devtools": 39.0,
+    "espace": 40.0,
+    "regulation": 87.0,
+    "fintech": 79.0,
+    "quantique": 36.0,
+    "modeles": 57.0,
+    "opensource": 8.0,
+    "robotique": 35.0
+  },
+  "part_ia": 0.3
+}

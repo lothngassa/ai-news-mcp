@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "b01",
+    "question": "What was in the AI news brief of 2026-11-19?",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-11-19"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-11-19"
+        }
+      }
+    ],
+    "answer": "**AI news brief of 2026-11-19**\n\nStories:\n1. Anthropic debuts on Wall Street as a $2 trillion company.\n2. Google launches Gemini 4 Neon. It has Opus 5.5-level coding performance at 25% lower API token prices.\n3. Anthropic's record US$81.3 billion IPO arms the US AI giant for a price war with Chinese rivals.\n4. Retail investor enthusiasm for the Anthropic IPO is set to rival the SpaceX debut.\n5. Anthropic hits Nasdaq at $111, 33% above its IPO price.\n6. Google introduces Tool Retrieval in the Gemini API.\n7. Gemini on Mac can now use your computer.\n8. How Nvidia chips ended up within reach of China's military.\n9. Critics hail Grand Theft Auto VI as a masterpiece, with one calling it the \"most extraordinary virtual world.\"\n10. Samsung releases the first One UI 9.5 beta for the Galaxy S26 series.\n\nMost active sectors, in articles per day:\n- chips: 109.4\n- funding: 103.1\n- mobile: 64.6\n- cybersecurity: 54.7\n- regulation: 54.2\n\nAI news made up 32.9% of the brief. The archive has no links or outlet details for these stories.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.4,
+    "cost_usd": 0.0198203,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b02",
+    "question": "Show me the latest daily brief.",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "absent_or_eq": "2026-12-08"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {}
+      }
+    ],
+    "answer": "Latest brief: **2026-12-08** (AI news share: 31.8%)\n\n**Stories**\n1. Google is adding image creation and editing to Search with Nano Banana 3, which it calls its best image model yet.\n2. A Chinese CEO is accused of diverting AI chips to China on behalf of Megaspeed.\n3. Anthropic is trying to block Claude from being used to crack security systems.\n4. The New York Times is suing SpaceX to stop Grok from taking news in real time.\n5. Canva launched Cora, a new AI assistant, after layoffs and slowing growth.\n6. Anthropic prohibits using Claude to break encryption.\n7. Samsung shares fell after its $14.5B Modexus buyout, which expands its AI cooling business.\n8. NASA's Roman telescope has begun delivering its first views of the cosmos.\n9. GTA 6 now runs on Samsung smart TVs without a console.\n10. The government says a social media ban will be an \"emergency brake\" for online harm to children.\n\n**Top sectors** (articles per day)\n| Sector | Articles/day |\n|---|---|\n| Chips | 100.8 |\n| Funding | 90.2 |\n| Mobile | 84.0 |\n| Regulation | 74.7 |\n| Cybersecurity | 55.4 |\n\nThe brief gave no links or outlet names for any of these stories.\n\nI can search for more on any of them, such as the Anthropic security policy or the chip diversion case.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 11.1,
+    "cost_usd": 0.0197258,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b03",
+    "question": "What share of the news was about AI on 2026-12-01?",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-12-01"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-12-01"
+        }
+      }
+    ],
+    "answer": "AI news made up **35.1%** of the news in the brief of 2026-12-01.\n\nThe brief had 7 stories. They included OpenAI and AWS expanding their partnership at re:Invent, and Anthropic delaying pretraining of its next models by at least 6 weeks. The most active sectors that day were chips, funding and mobile.\n\nSource: AI news brief of 2026-12-01.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 8.8,
+    "cost_usd": 0.0159554,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b04",
+    "question": "How many articles were read for the brief of 2026-12-08, and which stories made it?",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-12-08"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-12-08"
+        }
+      }
+    ],
+    "answer": "The brief for 2026-12-08 doesn't give a count of articles read. That field (`articles_read`) is empty in the archive, so I can't give you a number. The sector figures it does include are articles-per-day rates, such as 100.8 per day for chips. They aren't a total for the brief, so I haven't used them to estimate one.\n\nThe brief has 10 stories:\n\n1. Create and edit images in Search with Nano Banana 3, \"our best image model yet\"\n2. Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed\n3. Anthropic tries to block Claude AI from being used to crack security systems\n4. New York Times sues SpaceX to stop Grok from stealing news in real time\n5. Canva launches Cora, a new AI assistant, after layoffs and slowing growth\n6. Anthropic prohibits use of Claude to break encryption\n7. Samsung shares fall after the $14.5 billion Modexus buyout deal to expand its AI cooling business\n8. NASA's Roman telescope opens its eyes to \"an infinitude of galactic wonders\"\n9. GTA 6 agora roda em smart TVs da Samsung sem console (GTA 6 now runs on Samsung smart TVs without a console)\n10. Social media ban will be an \"emergency brake\" for online harm to children, government says\n\nThe top sectors that day were chips, funding, mobile, regulation and cybersecurity. AI news made up 31.8% of the brief. The archive has no outlet names or links for these stories.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.8,
+    "cost_usd": 0.0203455,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b05",
+    "question": "Which sectors were the most active on 2026-10-25?",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-10-25"
+          }
+        }
+      },
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": {
+            "eq": "2026-10-25"
+          },
+          "until": {
+            "eq": "2026-10-25"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-10-25"
+        }
+      }
+    ],
+    "answer": "The most active sectors in the 2026-10-25 brief, by articles per day, were:\n\n1. **Mobile** at 64.4\n2. **Funding** at 43.9\n3. **Chips** at 43.3\n4. **Regulation** at 33.3\n5. **Models** at 31.1\n\nAI news made up 32.2% of that day's coverage.\n\nThe stories in the brief fit these sectors. They included Apple's new iPad mini with an OLED display and A20 Pro chip, Anthropic's IPO filing, and Meta's $95 billion stock offering to fund AI expansion. They also included Microsoft's buyout offer to 60,000 employees, Dubai's AI campus targets, and new EU fees on Temu and AliExpress parcels.\n\nSource: AI news brief of 2026-10-25. The brief gave no links.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.0,
+    "cost_usd": 0.0172394,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b06",
+    "question": "Give me the top stories from October 22, 2026.",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-10-22"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-10-22"
+        }
+      }
+    ],
+    "answer": "Top stories from the AI news brief of 2026-10-22:\n\n1. **Uber brings ChatGPT Work to all employees with OpenAI.**\n2. **DeepSeek reportedly raises $15B days after US restrictions.**\n3. **1Password launches a way for AI agents to log in for you without seeing your password.**\n4. **Microsoft says a ConnectWise breach let Chinese spies into 2,250 cloud tenants.**\n5. **Third-party evaluators found vulnerabilities in an OpenAI monitoring system during a test pilot.**\n6. **Zuckerberg wins a Meta deal to help him cover the bill for a possible California billionaire tax.**\n7. **\"What Is PHP? Why Are Government and Business Websites Going Offline?\"**\n\n**Busiest sectors that day (articles per day):** chips (136), funding (109), mobile (105), cybersecurity (101) and regulation (83).\n\nAI news made up 33% of the brief.\n\nThe archive has no links or outlet names for these stories.\n\nSource: AI news brief of 2026-10-22",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.0,
+    "cost_usd": 0.0182561,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b07",
+    "question": "I missed the news on 2026-11-27. What happened?",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-11-27"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-11-27"
+        }
+      }
+    ],
+    "answer": "Here's the brief for 2026-11-27. It had 7 stories, and AI made up about 26% of the news.\n\n**Stories**\n- **OpenAI v. Apple:** OpenAI accuses Apple of stealing secrets and pressuring its suppliers.\n- **Nvidia chips in China:** Bloomberg reports that banned Nvidia Blackwell chips turned up in a Shanghai data center linked to Alice Huang.\n- **US Air Force breach:** Hackers reportedly breached the Air Force's flagship cloud computing platform.\n- **SAP layoffs:** SAP is reportedly cutting at least 10,000 jobs as part of an AI push.\n- **Tencent open-source release:** Tencent Hunyuan open-sourced DFly2, a speculative-decoding draft model.\n- **Swiggy:** Instamart plans 340 job cuts in a restructuring.\n- **UK cyber incident:** The British social security system took services offline after a \"cyber incident.\"\n\n**Most active sectors** (articles per day)\n1. Chips: 97\n2. Mobile: 95\n3. Regulation: 63\n4. Cybersecurity: 61\n5. Funding: 50\n\nThe brief gave no links or outlet names for these stories. I can search the archive for follow-ups on any of them, such as the OpenAI–Apple dispute or the Blackwell chips.\n\n*Source: AI news brief of 2026-11-27*",
+    "model": "claude-sonnet-5-5",
+    "seconds": 11.7,
+    "cost_usd": 0.019541299999999998,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b08",
+    "question": "Was there a brief on 2026-11-10? If so, what did it say?",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-11-10"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-11-10"
+        }
+      }
+    ],
+    "answer": "No, there's no brief for 2026-11-10. The archive skips some days, and the closest ones are 2026-11-05, 2026-11-06 and 2026-11-07.\n\nI can pull up one of those, or the week summary for the week of 2026-11-09 if you want to see what else was covered that week.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 8.5,
+    "cost_usd": 0.0138133,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b09",
+    "question": "List the stories of the 2026-12-05 brief with their sources.",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-12-05"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-12-05"
+        }
+      }
+    ],
+    "answer": "The 2026-12-05 brief has 5 stories. The archive has no source information for any of them. Every story has an empty outlet and URL.\n\n1. Joint statement from OpenAI and Anthropic on recent advances in cryptography\n2. Nvidia crisis deepens as \"material weaknesses\" in financial controls emerge, delays filing\n3. Jensen Huang does not recall\n4. Chinese-linked hackers said to have hacked several U.S. agencies: Report\n5. Dubai Police use AI to predict new synthetic drugs\n\nThe brief also lists these top sectors by articles per day:\n- chips: 85\n- mobile: 57\n- cybersecurity: 34\n- fintech: 30\n- regulation: 25\n\nAI news made up 24.4% of the brief.\n\nCite it as \"AI news brief of 2026-12-05\".",
+    "model": "claude-sonnet-5-5",
+    "seconds": 9.7,
+    "cost_usd": 0.016994299999999997,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "b10",
+    "question": "What was the very first brief in the archive about?",
+    "expect": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": {
+            "eq": "2026-10-20"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "get_brief",
+        "args": {
+          "date": "2026-10-20"
+        }
+      }
+    ],
+    "answer": "The first brief in the archive is from **2026-10-20**. It was a mixed bag of AI and tech industry stories:\n\n- China criticized the U.S. ban on DeepSeek in government systems.\n- OpenAI acquired Orchestra Bio.\n- Elice, a Korean AI data centre firm, fell 32% in a record-worst IPO debut.\n- Prosecutors said Saudis aided the family of an engineer accused of bugging OpenAI.\n- Anthropic was reported to be in talks with neocloud Nscale over a second multibillion-dollar deal (per CNBC).\n- A judge dismissed Sam Altman's sister's sexual abuse lawsuit.\n- Elon Musk said a Tesla-SpaceX merger is being considered.\n\nThe most active sectors that day were mobile, chips, funding, models and regulation. AI made up 32.7% of the news.\n\nThe archive didn't include links for these stories. Source: AI news brief of 2026-10-20.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.0,
+    "cost_usd": 0.0179265,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s01",
+    "question": "Find every story about Anthropic.",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "anthropic"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "Anthropic",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "I found 23 stories about Anthropic in the archive (2026-10-20 to 2026-12-08). None of them came with a link. Briefs are listed by date, newest first.\n\n**Encryption and security**\n- 2026-12-08: Anthropic tries to block Claude AI from being used to crack security systems\n- 2026-12-08: Anthropic prohibits use of Claude to break encryption\n- 2026-12-06: OpenAI and Anthropic say their discovery prompted US encryption warning\n- 2026-12-05: Joint statement from OpenAI and Anthropic on recent advances in cryptography\n- 2026-12-01: Anthropic says mathematical find raises questions about some forms of post-quantum encryption\n\n**Models and product**\n- 2026-12-01: Anthropic delays pretraining of its next models by at least 6 weeks\n- 2026-11-28: Anthropic denies that Claude is \"trained to sabotage work\"\n- 2026-11-01: DeepSeek unveils AI \"super agent\" in coding race with OpenAI, Anthropic\n- 2026-10-21: Anthropic joins the A.I. agent race with Claude Duet\n\n**IPO and markets**\n- 2026-11-24: Anthropic shares fall below IPO price, a worrying sign for AI startups\n- 2026-11-19: Anthropic debuts on Wall Street as a $2 trillion company\n- 2026-11-19: Anthropic's record US$81.3 billion IPO arms US AI giant for price war with Chinese rivals\n- 2026-11-19: Retail investor enthusiasm for Anthropic IPO to rival SpaceX debut\n- 2026-11-19: Anthropic hits Nasdaq exchanges at $111, 33% above IPO price\n- 2026-11-07: OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO\n- 2026-11-06: Anthropic's $1.5 trillion IPO hits resistance as investors balk at valuation\n- 2026-10-26: Anthropic's IPO is risky business\n- 2026-10-26: The key numbers from Anthropic's IPO filing\n- 2026-10-25: Anthropic officially files for its public debut\n\n**Infrastructure and compute**\n- 2026-11-26: Japan's JERA aims to build Anthropic, Meta data centers near power plants\n- 2026-11-07: Anthropic secures $3.4 billion generator deal for AI data centers, FT reports\n- 2026-10-30: Nvidia weighs credit guarantees for Anthropic data center\n- 2026-10-20: Anthropic in talks with neocloud Nscale over second multibillion-dollar deal, source tells CNBC\n\nThe IPO is the biggest thread. Anthropic filed on 2026-10-25 and began trading on 2026-11-19 at $111, 33% above the IPO price. By 2026-11-24 the shares had fallen below the IPO price. From late November into December, the coverage shifted to cryptography and security.\n\nThe search matched on the keyword \"Anthropic\". Stories that cover Claude without naming the company could be missing.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 13.6,
+    "cost_usd": 0.028821199999999998,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s02",
+    "question": "What news was there about SpaceX in the archive?",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "spacex"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "SpaceX",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "The archive (2026-10-20 to 2026-12-08) has 9 SpaceX stories. None of them came with a link.\n\n**Tesla–SpaceX merger**\n- 2026-10-20: Elon Musk says a Tesla–SpaceX merger is being considered.\n- 2026-10-21: \"Why is Elon Musk plotting a mega-merger of SpaceX and Tesla?\"\n- 2026-12-07: Tesla and SpaceX end merger talks.\n\n**Orbital data centers and satellites**\n- 2025-11-25: Musk's plan to send a million SpaceX data satellites into space is approved.\n- 2026-12-01: SpaceX eyes Q3 2027 for its first orbital data center launches.\n\n**IPO and shares**\n- 2026-11-19: Retail investor enthusiasm for an Anthropic IPO is expected to rival the SpaceX debut.\n- 2026-11-25: Musk pledges to give two SpaceX shares to every child in the US.\n\n**AI-related deals and legal action**\n- 2026-12-03: OpenAI reverses its Cursor cutoff after a new deal with SpaceX.\n- 2026-12-08: The New York Times sues SpaceX to stop Grok from stealing news in real time.\n\nThe merger story runs from the start of the archive to its end. It opens on 10/20 with Musk saying a merger is being considered and closes on 12/07 with the talks ended.\n\nI can pull the full brief for any of these dates if you want more detail.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 12.2,
+    "cost_usd": 0.020088699999999998,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s03",
+    "question": "Did the briefs mention Apple between 2026-11-01 and 2026-11-30?",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "apple"
+            ]
+          },
+          "since": {
+            "eq": "2026-11-01"
+          },
+          "until": {
+            "eq": "2026-11-30"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "Apple",
+          "since": "2026-11-01",
+          "until": "2026-11-30",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "Yes. The briefs mentioned Apple in five stories between 2026-11-01 and 2026-11-30. None of the results had a link.\n\n- **2026-11-03:** Apple's latest watchOS beta includes its new always-on Audio Intelligence features.\n- **2026-11-17:** Apple addresses outages affecting Apple Pay, iCloud and apps.\n- **2026-11-26:** Apple pulls the MiniMax AI chatbot from the App Store over child safety concerns.\n- **2026-11-27:** OpenAI accuses Apple of stealing secrets and pressuring its suppliers. The headline is in French: \"OpenAI accuse Apple de vol de secrets et de pressions sur ses fournisseurs\".\n- **2026-11-28:** OpenAI's new countersuit accuses Apple of \"unlawfully pressuring vendors\".\n\nMost of the coverage came in the last week of the month and concerned the OpenAI–Apple legal dispute.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 9.5,
+    "cost_usd": 0.0182881,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s04",
+    "question": "Any stories about AI regulation in Europe?",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "regulat",
+              "eu",
+              "europe",
+              "act"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "EU AI Act Europe regulation",
+          "limit": 20
+        }
+      }
+    ],
+    "answer": "The archive has very little on European AI regulation. The searches turned up no story about the EU AI Act, the European Commission or any other European rule-making.\n\nThe closest match is from the 2026-12-07 brief: **Meta launches AI assistant Muse in EU**. It's a product launch in the EU, and I only have the headline, so I can't say whether it touches on regulation. It has no link.\n\nEvery other hit scored low and has nothing to do with Europe. Two are loosely related to oversight, but neither is European:\n- 2026-11-25: 42 state AGs are trying to stop Character.AI from selling users' chats. This is US state-level.\n- 2026-11-26: Apple pulls the MiniMax AI chatbot from the App Store over child safety concerns.\n\nI can run narrower searches, such as \"GDPR\", \"Digital Services Act\", \"European Commission\" or \"data protection\". I can also pull the regulation sector trend for the period. Do you want me to try either?",
+    "model": "claude-sonnet-5-5",
+    "seconds": 11.6,
+    "cost_usd": 0.0218248,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s05",
+    "question": "Which stories talked about IPOs?",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "ipo"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "IPO",
+          "limit": 50
+        }
+      },
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "initial public offering listing",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "Eleven stories mention an IPO in the archive (2026-10-20 to 2026-12-08). Most are about Anthropic's IPO. None has a link.\n\n**Anthropic IPO**\n- 2026-10-25: \"Anthropic officially files for its public debut\"\n- 2026-10-26: \"The Key Numbers From Anthropic's IPO Filing\"\n- 2026-10-26: \"Anthropic's IPO is risky business\"\n- 2026-11-06: \"Anthropic's $1.5 trillion IPO hits resistance as investors balk at valuation\"\n- 2026-11-07: \"OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO\"\n- 2026-11-19: \"Anthropic's record US$81.3 billion IPO arms US AI giant for price war with Chinese rivals\"\n- 2026-11-19: \"Retail investor enthusiasm for Anthropic IPO to rival SpaceX debut\"\n- 2026-11-19: \"Anthropic hits Nasdaq exchanges at $111, 33% above IPO price\"\n- 2026-11-24: \"Anthropic shares fall below IPO price, a worrying sign for AI startups\"\n\n**Other IPOs**\n- 2026-10-20: \"Korean AI data centre firm Elice sinks 32% in a record-worst IPO debut\"\n- 2026-10-27: \"Jio shares surge 21% in market debut after blockbuster India IPO\"\n\n**OpenAI ahead of an IPO**\n- 2026-10-23: \"OpenAI working on new $30B raise at $1.25T valuation ahead of IPO\"\n\nThe search also returned 2026-10-25, \"Meta announces $95 billion stock offering to fund AI expansion\". That is a stock offering by a company that is already public, so it isn't an IPO. The other weak matches (a Senate hearing and a UAE government assistant) only matched on the word \"public\".",
+    "model": "claude-sonnet-5-5",
+    "seconds": 11.7,
+    "cost_usd": 0.0245142,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s06",
+    "question": "Find headlines about Jensen Huang.",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "huang",
+              "jensen"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "Jensen Huang",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "Here are the headlines about Jensen Huang in the archive (2026-10-20 to 2026-12-08). The archive gave no links for any of them.\n\n**Senate hearing (Dec)**\n- 2026-12-05: \"Jensen Huang does not recall\"\n- 2026-12-04: \"'Unbelievable': Jensen Huang's biggest stumbles at the Senate hearing\"\n- 2026-12-03: \"Nvidia's Jensen Huang Faces Public Scolding at Senate Hearing\"\n- 2026-12-03: \"Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks\"\n- 2026-12-03: \"Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say\"\n\n**Return as CEO (late Nov)**\n- 2026-11-26: \"Jensen Huang's back, but the chips are still down for SEA\"\n- 2026-11-25: \"Jensen Huang Is Back, and So Is His Plaque at Denny's\"\n- 2026-11-24: \"Mamdani questions AI economy as Jensen Huang returns to Nvidia – video\"\n- 2026-11-24: \"How Trump and Silicon Valley forced Nvidia to take Jensen Huang back\"\n- 2026-11-24: \"Nvidia's Jensen Huang says he is in therapy, as comeback rally fades\"\n- 2026-11-22: \"Jensen Huang reinstated as Nvidia CEO, board chair\"\n- 2026-11-22: \"Tech leaders are celebrating Jensen Huang's return\"\n\n**Departure and campaign to bring him back (mid-Nov)**\n- 2026-11-17: \"Jensen Huang Says He Would Return as Nvidia CEO if Asked\"\n- 2026-11-16: \"How Jensen Huang's Secret Led to His Downfall at Nvidia\"\n- 2026-11-16: \"The open-source movement wants Jensen Huang back\"\n- 2026-11-16: \"Nvidia's board is reportedly 'not considering' hiring Jensen Huang back\"\n\n**Earlier**\n- 2026-10-29: \"Nvidia Chief, Jensen Huang, Is Seen as Target of Chinese Spy Plot\"\n\n**Partial matches**\n- 2026-11-27: \"Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports\"\n- 2026-11-16: \"Trump backs return of ex-Nvidia boss after 'Bring Jensen Back' campaign launched\"\n\nThe headlines tell a story: he left Nvidia, a campaign to bring him back followed, he was reinstated on 2026-11-22, and he then faced a Senate hearing in early December. I can pull the full brief for any of these dates if you'd like more detail.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 13.1,
+    "cost_usd": 0.0275086,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s07",
+    "question": "What did the archive say about Google Gemini in December 2026?",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "gemini",
+              "google"
+            ]
+          },
+          "since": {
+            "eq": "2026-12-01"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "Google Gemini",
+          "since": "2026-12-01",
+          "until": "2026-12-31",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "The archive only covers 2026-12-01 to 2026-12-08, so this is early December only. It has two relevant stories:\n\n- **2026-12-03: Google launches Gemini 4 Live for voice, AI translation.** This was the direct match. The archive has no link or outlet for it.\n- **2026-12-04: Google releases MedGemma 2, open AI model for clinical apps.** This is a weaker match. MedGemma is part of Google's Gemma open-model family, not Gemini itself. The archive has no link or outlet for it either.\n\nThe search returned only these two stories, with no further detail. I can pull the full briefs for those two days to see the surrounding context if you'd like.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.7,
+    "cost_usd": 0.0164655,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s08",
+    "question": "Were there stories about data centers in October 2026?",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "data cent",
+              "datacent"
+            ]
+          },
+          "since": {
+            "between": [
+              "2026-10-01",
+              "2026-10-20"
+            ]
+          },
+          "until": {
+            "between": [
+              "2026-10-30",
+              "2026-10-31"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "data center",
+          "since": "2026-10-01",
+          "until": "2026-10-31",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "Yes, but only a few. The archive starts on 2026-10-20, so it covers just the last part of October. I found two relevant stories:\n\n- **2026-10-30:** \"Nvidia weighs credit guarantees for Anthropic data center.\"\n- **2026-10-20:** \"Korean AI data centre firm Elice sinks 32% in a record-worst IPO debut.\"\n\nThe search also returned two weaker matches that aren't about data centers. One is a Meta data-privacy ruling (2026-10-21). The other is a malicious extension in Cursor's marketplace (2026-10-30). Neither story came with a link.\n\nI can search related terms such as \"compute\", \"GPU cluster\" or \"power\", or pull the full briefs for those days, if you want more.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.3,
+    "cost_usd": 0.017139,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s09",
+    "question": "Search for news about Tesla.",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "tesla"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "Tesla",
+          "limit": 20
+        }
+      }
+    ],
+    "answer": "The archive (2026-10-20 to 2026-12-08) has four Tesla stories. None of them came with a link.\n\n- **2026-12-07:** Elon Musk's Tesla and SpaceX end merger talks.\n- **2026-11-06:** Tesla will wind down Cybertruck production as Musk focuses on robotics and AI.\n- **2026-10-21:** \"Why is Elon Musk plotting a mega-merger of SpaceX and Tesla?\"\n- **2026-10-20:** Musk says a Tesla–SpaceX merger is being considered.\n\nThe merger was floated on Oct 20–21 and talks ended by Dec 7. In between, Tesla said it would shift its focus from the Cybertruck to robotics and AI.\n\nI can pull the full brief for any of these dates if you want more detail.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 9.9,
+    "cost_usd": 0.0166237,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s10",
+    "question": "Find stories about encryption or cryptography.",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "encrypt",
+              "crypt"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "encryption",
+          "limit": 50
+        }
+      },
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "cryptography",
+          "limit": 50
+        }
+      },
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "post-quantum",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "I found six stories in the archive (2026-10-20 to 2026-12-08). They're parts of one developing thread. None of them has a link.\n\n**Timeline**\n- **2026-12-01:** Anthropic says mathematical find raises questions about some forms of post-quantum encryption\n- **2026-12-03:** NSA pushes post-quantum cryptography, but quantum computers not the cause\n- **2026-12-03:** How to Understand the NSA's and Big Tech's AI Encryption Warnings\n- **2026-12-05:** Joint statement from OpenAI and Anthropic on recent advances in cryptography\n- **2026-12-06:** OpenAI and Anthropic say their discovery prompted US encryption warning\n- **2026-12-08:** Anthropic prohibits use of Claude to break encryption\n\nGoing by the headlines, an AI-assisted mathematical finding cast doubt on some post-quantum schemes. The NSA and the AI labs then issued warnings. The labs said their discovery prompted the US warning. Anthropic then banned using Claude to break encryption. I only have the headlines, so I can't confirm the details. I can pull the full daily briefs for any of these dates if you'd like.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 11.0,
+    "cost_usd": 0.0218374,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s11",
+    "question": "What happened with Microsoft according to the briefs?",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "microsoft"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "Microsoft",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "According to the briefs (2026-10-20 to 2026-12-08), Microsoft was in the news for these things, newest first:\n\n**Agents, security and outages**\n- **2026-12-07:** Nvidia, Microsoft and OpenAI teamed up to connect AI agents.\n- **2026-11-26:** Microsoft said hackers in China and North Korea were using an AI tool called ARTEX to break into global tech systems.\n- **2026-11-24:** Microsoft declared a \"Code Red\" after a 24-hour outage.\n- **2026-11-16:** The briefs ran a story on Microsoft's global outage and the fixes for it. The 11-24 story may be a second outage or a follow-up, but the headlines alone don't say.\n- **2026-10-22:** Microsoft said a ConnectWise breach let Chinese spies into 2,250 cloud tenants.\n\n**Money, workforce and infrastructure**\n- **2026-11-06:** Activists broke into the building site of a Microsoft datacentre in Amsterdam.\n- **2026-10-30:** Microsoft planned to raise $25 billion in debt to fund its AI buildout.\n- **2026-10-25 and 2026-10-26:** Microsoft offered buyouts to 60,000 employees, about a quarter of its workforce.\n\n**Research**\n- **2026-10-23:** Microsoft developed an AI tool that can diagnose \"sequentially\" like a doctor.\n\nThe search returned only headlines, with no links or outlet names. I can open any of these briefs for more detail if you'd like.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 11.5,
+    "cost_usd": 0.0205273,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "s12",
+    "question": "Show me news about Samsung between 2026-12-01 and 2026-12-08.",
+    "expect": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": {
+            "any": [
+              "samsung"
+            ]
+          },
+          "since": {
+            "eq": "2026-12-01"
+          },
+          "until": {
+            "eq": "2026-12-08"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "search_stories",
+        "args": {
+          "query": "Samsung",
+          "since": "2026-12-01",
+          "until": "2026-12-08",
+          "limit": 50
+        }
+      }
+    ],
+    "answer": "Two stories mentioned Samsung between 2026-12-01 and 2026-12-08. Both ran in the 2026-12-08 brief:\n\n1. **Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business.** The headline says Samsung is buying Modexus to grow its AI cooling business. Its shares fell after the news.\n2. **\"GTA 6 agora roda em smart TVs da Samsung sem console.\"** In English: GTA 6 now runs on Samsung smart TVs without a console.\n\nNeither story has a link or an outlet in the archive, so I only have the headlines. I can pull the full 2026-12-08 brief for more context if you'd like.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 9.9,
+    "cost_usd": 0.0166161,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "t01",
+    "question": "Which sector got the most news coverage over the whole archive?",
+    "expect": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "sector": {
+            "absent": true
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-10-20",
+          "until": "2026-12-08"
+        }
+      }
+    ],
+    "answer": "**Chips** got the most coverage across the archive (2026-10-20 to 2026-12-08, 31 briefs). Its average activity score was 96.7.\n\nCoverage also grew over the period. The second-half average was 103.2, against 89.9 in the first half, a rise of 14.8%.\n\nThe next sectors were:\n- **Mobile:** 82.7, down 17% over the period.\n- **Funding:** 72.2, down 10.6%.\n- **Cybersecurity:** 54.8, down 25.5%.\n- **Regulation:** 52.2, roughly flat.\n\nChips was the top sector, and one of only three sectors that grew (fintech and quantum were the others).",
+    "model": "claude-sonnet-5-5",
+    "seconds": 9.7,
+    "cost_usd": 0.017928100000000002,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "t02",
+    "question": "How did chip news evolve day by day in November 2026?",
+    "expect": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "sector": {
+            "any": [
+              "chip"
+            ]
+          },
+          "since": {
+            "eq": "2026-11-01"
+          },
+          "until": {
+            "eq": "2026-11-30"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-11-01",
+          "until": "2026-11-30",
+          "sector": "chips"
+        }
+      }
+    ],
+    "answer": "Chip coverage in November 2026 rose over the month. The archive has 14 briefs for the month, and the series only covers those days. Values are articles per day.\n\n| Date | Articles/day |\n|---|---|\n| Nov 1 | 42.5 |\n| Nov 3 | 73.0 |\n| Nov 5 | 88.7 |\n| Nov 6 | 114.0 |\n| Nov 7 | 40.2 |\n| Nov 16 | 58.3 |\n| **Nov 17** | **175.6** (peak) |\n| Nov 19 | 109.4 |\n| Nov 22 | 66.6 |\n| Nov 24 | 154.5 |\n| Nov 25 | 121.5 |\n| Nov 26 | 96.0 |\n| Nov 27 | 97.0 |\n| Nov 28 | 39.7 |\n\n**Trends**\n- **Early month (Nov 1–6):** Coverage climbed steadily from 42.5 to 114, then dropped to 40.2 on Nov 7.\n- **Gap:** There are no briefs from Nov 8 to Nov 15, so I can't say what happened in that stretch.\n- **Mid month:** Coverage spiked to 175.6 on Nov 17, the highest of the month. It fell back to 66.6 by Nov 22.\n- **Late month:** There was a second surge to 154.5 on Nov 24. Coverage then eased to about 96 on Nov 26–27 and fell to 39.7 on Nov 28.\n- **Overall:** The daily average was 91.2. The first-half average was 84.6 and the second-half average was 97.8, a rise of 15.6%. AI's share of news averaged 28.9% over the period.\n\nI only pulled the volume series, so I don't know what drove the Nov 17 and Nov 24 spikes. I can pull those briefs and look at the stories if you'd like.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 12.3,
+    "cost_usd": 0.0212007,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "t03",
+    "question": "Is cybersecurity news growing or shrinking?",
+    "expect": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "sector": {
+            "absent_or_any": [
+              "cyber"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "sector": "cybersecurity"
+        }
+      }
+    ],
+    "answer": "Cybersecurity news is shrinking. The archive runs from 2026-10-20 to 2026-12-08, across 31 briefs.\n\n- **Average:** about 54.8 articles per day.\n- **First half of the period:** 63.1 per day.\n- **Second half:** 47.0 per day.\n- **Change:** down about 25.5%.\n\nThe daily numbers are noisy. They peaked at 101 on 2026-10-22 and 100 on 2026-11-06, and dropped to 13 on 2026-12-06 and 14.6 on 2026-11-16. Weekends are consistently low, so some of the swings come from that. The drop between halves still holds, although the archive has gaps. For example, there are no briefs from 2026-11-08 to 2026-11-15. Those missing days could shift the comparison somewhat.\n\nThe latest readings were 87 on 2026-12-07 and 55.4 on 2026-12-08. That is a partial rebound, but still below the early-period peaks.\n\nAcross the period, an average of 29.9% of news was AI-related.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.7,
+    "cost_usd": 0.0192252,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "t04",
+    "question": "Compare the activity of robotics and space between 2026-10-20 and 2026-11-30.",
+    "expect": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": {
+            "eq": "2026-10-20"
+          },
+          "until": {
+            "eq": "2026-11-30"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-10-20",
+          "until": "2026-11-30"
+        }
+      },
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-10-20",
+          "until": "2026-11-30",
+          "sector": "robotics"
+        }
+      },
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-10-20",
+          "until": "2026-11-30",
+          "sector": "space"
+        }
+      }
+    ],
+    "answer": "**Robotics vs. space, 2026-10-20 to 2026-11-28** (24 briefs; the archive has none after 11-28 in this window)\n\n| | Robotics | Space |\n|---|---|---|\n| Average daily activity | **33.5** | 30.5 |\n| First-half average | 38.2 | 33.3 |\n| Second-half average | 28.9 | 27.7 |\n| Change | **-24.3%** | -16.8% |\n| Rank among 13 sectors | 8th | 11th |\n\n**Takeaways**\n- Robotics was slightly more active overall (33.5 vs 30.5). Both sectors sit in the middle-to-lower part of the ranking. Chips (94.4), mobile (83.8) and funding (71.6) lead it.\n- Both sectors cooled off. Robotics fell faster (-24.3% vs -16.8%), so the gap between them narrowed from about 5 points in the first half to about 1 point in the second.\n- Robotics peaked at 62 on 10-22 and 60 on 10-30. Its low was 9.6 on 11-16.\n- Space peaked at 51 on 10-20, 50.6 on 11-25 and 49 on 11-06. Its low was 11.1 on 11-16.\n- Space picked up late in the period (50.6 on 11-25, 40 on 11-26), while robotics was steadier at 25–40.\n- Both sectors dropped on 11-16, and the archive has no briefs from 11-08 to 11-15. Their daily values swing a lot, so treat the averages as rough.\n- For context, activity fell in 12 of the 13 sectors over the period. Only chips grew (+5.1%). The average AI share of news was 30.2%.\n\nI can look up the stories behind specific spikes, such as robotics on 10-22 or space on 11-25, if you want.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 14.4,
+    "cost_usd": 0.0304042,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "t05",
+    "question": "What was the average share of AI news in November 2026?",
+    "expect": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": {
+            "eq": "2026-11-01"
+          },
+          "until": {
+            "eq": "2026-11-30"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-11-01",
+          "until": "2026-11-30"
+        }
+      }
+    ],
+    "answer": "The average share of AI news in November 2026 was **28.9%**.\n\nThat figure comes from the 14 briefs in the archive between 2026-11-01 and 2026-11-28. The last November brief is dated the 28th, so 29–30 November aren't included.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.5,
+    "cost_usd": 0.0165,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "t06",
+    "question": "Show me the day-by-day funding news numbers since 2026-11-15.",
+    "expect": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "sector": {
+            "any": [
+              "funding"
+            ]
+          },
+          "since": {
+            "eq": "2026-11-15"
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-11-15",
+          "sector": "funding"
+        }
+      }
+    ],
+    "answer": "Funding news, articles per day, from 2026-11-16 to 2026-12-08. The archive has 16 briefs in that window, and days with no brief are missing.\n\n| Date | Articles/day |\n|---|---|\n| 2026-11-16 | 32.0 |\n| 2026-11-17 | 108.8 |\n| 2026-11-19 | 103.1 |\n| 2026-11-22 | 32.7 |\n| 2026-11-24 | 69.9 |\n| 2026-11-25 | 87.8 |\n| 2026-11-26 | 67.0 |\n| 2026-11-27 | 50.0 |\n| 2026-11-28 | 21.5 |\n| 2026-12-01 | 43.2 |\n| 2026-12-03 | 107.0 |\n| 2026-12-04 | 91.5 |\n| 2026-12-05 | 23.0 |\n| 2026-12-06 | 22.0 |\n| 2026-12-07 | 143.0 |\n| 2026-12-08 | 90.2 |\n\n- **Average:** 68.3 articles per day. The first half of the period averaged 68.9 and the second half 67.7, a change of -1.7%, so the level was roughly flat.\n- **Peak:** 2026-12-07 had 143.0, the highest of the period.\n- **Lows:** 2026-11-28 (21.5), 2026-12-06 (22.0) and 2026-12-05 (23.0) were the lowest days.\n- **AI share:** AI news averaged 28.6% of all news over the period.\n\nI can pull the funding stories from a specific day, such as the 12-07 peak, if you want them.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 12.5,
+    "cost_usd": 0.020224600000000002,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "t07",
+    "question": "Which sectors shrank the most between October and December 2026?",
+    "expect": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "sector": {
+            "absent": true
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-10-01",
+          "until": "2026-12-31"
+        }
+      }
+    ],
+    "answer": "Between 2026-10-20 and 2026-12-08, these sectors shrank the most. The archive starts on October 20, so October is only partly covered. \"Change\" compares the average of the first half of the period with the average of the second half.\n\n| Rank | Sector | First half | Second half | Change |\n|---|---|---|---|---|\n| 1 | open-source | 20.5 | 8.3 | **−59.5%** |\n| 2 | models | 58.7 | 33.8 | **−42.4%** |\n| 3 | dev-tools | 41.5 | 26.9 | **−35.2%** |\n| 4 | agents | 35.9 | 24.3 | −32.3% |\n| 5 | cybersecurity | 63.1 | 47.0 | −25.5% |\n| 6 | robotics | 36.3 | 28.8 | −20.7% |\n\nMobile (−17%), space (−14.9%) and funding (−10.6%) also fell, and regulation was roughly flat (−1.5%).\n\nThree sectors grew: quantum (+123.5%, from a small base of about 5 to 11), fintech (+17.2%) and chips (+14.8%). Chips was also the busiest sector overall, with an average of 96.7.\n\nOpen-source has the largest percentage drop, but its base was small, so the fall is only about 12 points. Models lost the most in absolute terms, about 25 points.\n\nThe average share of AI news over the period was 29.9%.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 12.6,
+    "cost_usd": 0.0204411,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "t08",
+    "question": "How much regulation news was there per day in the first half of November 2026?",
+    "expect": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "sector": {
+            "any": [
+              "regulation"
+            ]
+          },
+          "since": {
+            "eq": "2026-11-01"
+          },
+          "until": {
+            "between": [
+              "2026-11-14",
+              "2026-11-16"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-11-01",
+          "until": "2026-11-15",
+          "sector": "regulation"
+        }
+      },
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-11-08",
+          "until": "2026-11-15",
+          "sector": "regulation"
+        }
+      }
+    ],
+    "answer": "The archive has no briefs from 2026-11-08 to 2026-11-15, so I only have data for Nov 1–7. Regulation news per day (articles per day) on the days that have a brief:\n\n| Date | Articles/day |\n|---|---|\n| 2026-11-01 | 20.5 |\n| 2026-11-03 | 48.4 |\n| 2026-11-05 | 53.4 |\n| 2026-11-06 | 76.0 |\n| 2026-11-07 | 18.4 |\n\n- **Average:** 43.3 articles per day across those 5 briefs.\n- **Trend:** The first-half average was 34.5 and the second-half average was 49.3, a rise of about 43%. Coverage peaked on Nov 6.\n- **Missing days:** There are no briefs for Nov 2 or Nov 4, and none after Nov 7.\n- **AI share:** AI news averaged 29.7% of the news over the period.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.0,
+    "cost_usd": 0.021297999999999997,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "w01",
+    "question": "Summarize the week of 2026-11-23.",
+    "expect": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": {
+            "between": [
+              "2026-11-23",
+              "2026-11-29"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": "2026-11-23"
+        }
+      }
+    ],
+    "answer": "# Week of 2026-11-23 to 2026-11-29\n\nThere were five briefs this week (Nov 24–28). AI news averaged 26.1% of coverage. The busiest sectors, by articles per day, were chips (101.7), mobile (80.2), funding (59.2), regulation (55.6) and cybersecurity (47.5). None of the stories came with links.\n\n## Main themes\n\n**Nvidia and Jensen Huang** were the most-mentioned names, with 6 headlines each.\n- Nov 24: Huang returned to Nvidia, and coverage looked at how Trump and Silicon Valley pushed for it. Huang said he is in therapy, and the comeback rally was fading.\n- Nov 25–26: Nvidia halted chip sales to Southeast Asia as the US tightened China restrictions.\n- Nov 27: Bloomberg reported that banned Blackwell chips turned up in a Shanghai data center.\n\n**OpenAI, Apple, Anthropic and Cisco**\n- Nov 24: OpenAI and Cisco introduced Shirudo. On Nov 28, Cisco and OpenAI launched a project to safeguard agentic AI.\n- Nov 25: OpenAI said it is merging Chat and Work, and heavy ChatGPT users may hit limits sooner.\n- Nov 27–28: OpenAI filed a countersuit accusing Apple of stealing secrets and unlawfully pressuring vendors.\n- Nov 24: Anthropic shares fell below their IPO price, which was read as a worrying sign for AI startups.\n- Nov 28: Anthropic denied that Claude is \"trained to sabotage work.\"\n- Nov 26: Japan's JERA aims to build data centers for Anthropic and Meta near power plants.\n\n**Security incidents**\n- Nov 24: Microsoft declared \"Code Red\" after a 24-hour outage.\n- Nov 26: Microsoft said hackers in China and North Korea are using an AI tool called ARTEX to break into tech systems.\n- Nov 26: Binance lifted its withdrawal suspension after a $6.3 billion crypto heist.\n- Nov 27: Hackers reportedly breached the US Air Force's flagship cloud computing platform.\n- Nov 27: A \"cyber incident\" took British social security services offline.\n- Nov 24: CrowdStrike's CEO defended the Zscaler acquisition.\n\n**Regulation, safety and legal**\n- Nov 25: 42 state attorneys general are trying to stop Character.AI from selling users' chats.\n- Nov 26: Apple pulled the MiniMax AI chatbot from the App Store over child safety concerns.\n- Nov 24: Tidal banned 100% AI-generated music and plans to delete more than 27 million tracks.\n- Nov 24: Huawei was found guilty of stealing US trade secrets but acquitted of racketeering.\n\n**Jobs, space and other items**\n- Nov 27: SAP is reportedly cutting at least 10,000 jobs in an AI push. Swiggy's Instamart plans 340 job cuts.\n- Nov 25: A plan to launch a million SpaceX data satellites was approved. Musk also pledged two SpaceX shares to every child in the US.\n- Nov 24: Meta brought its Muse AI assistant into Instagram DMs.\n- Nov 27: Tencent Hunyuan open-sourced DFly2, a speculative-decoding draft model.\n- Nov 26: Rockstar staff voted 75% against union recognition.\n\nI can look further into any of these, such as the Nvidia export story or the OpenAI–Apple dispute.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 12.6,
+    "cost_usd": 0.034873600000000005,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "w02",
+    "question": "What were the most mentioned companies in the week of 2026-11-30?",
+    "expect": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": {
+            "between": [
+              "2026-11-30",
+              "2026-12-06"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": "2026-11-30"
+        }
+      }
+    ],
+    "answer": "Most mentioned companies in the week of 2026-11-30 to 2026-12-06, by number of headlines in the briefs:\n\n| Rank | Company | Headlines |\n|---|---|---|\n| 1 | **Nvidia** | 6 |\n| 2 | **OpenAI** | 5 |\n| 3 | **Anthropic** | 4 |\n| 4 (tie) | **SpaceX** | 2 |\n| 4 (tie) | **Google** | 2 |\n\nThe archive also lists \"Jensen\" and \"Huang\" (5 each). Both refer to Nvidia's CEO, so they aren't separate companies. \"Senate\" (2) is an institution, not a company.\n\n- **Nvidia:** Most of its headlines concern the Senate hearing with Jensen Huang (12-03 to 12-06). Others cover the delayed filing over \"material weaknesses\" in financial controls (12-05) and the Model Risk Bench announcement (12-01).\n- **OpenAI:** Its stories include the expanded AWS partnership (12-01), the reversed Cursor cutoff after a SpaceX deal (12-03), and a tech sell-off over missed revenue fears (12-04). It also issued a joint statement with Anthropic on cryptography (12-05).\n- **Anthropic:** Its stories include the delay to pretraining of its next models (12-01) and the cryptography finding. The finding led to the joint statement with OpenAI and a US encryption warning (12-05 and 12-06).\n- **SpaceX:** Its two stories are the orbital data center timeline (12-01) and the OpenAI/Cursor deal (12-03).\n- **Google:** Its two stories are Gemini 4 Live (12-03) and MedGemma 2 (12-04).\n\nThere were no briefs on 11-30 or 12-02, so the week covers five briefs.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 11.7,
+    "cost_usd": 0.027637999999999996,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "w03",
+    "question": "Give me a recap of the most recent week.",
+    "expect": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": {
+            "absent_or_between": [
+              "2026-12-07",
+              "2026-12-13"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "week_summary",
+        "args": {}
+      }
+    ],
+    "answer": "**Week of Dec 7–13, 2026** (so far). Briefs exist for Dec 7 and Dec 8 only.\n\n**Dec 7**\n- Tesla and SpaceX ended their merger talks.\n- Meta launched its Muse AI assistant in the EU.\n- The New York Times is acquiring Letterboxd for $330M.\n- Nvidia, Microsoft and OpenAI are teaming up to connect AI agents.\n- Indian VC YourNest launched a $162M deeptech fund.\n- Vibe-coding startup Anything shut down its AI app builder. It had reached a $100M valuation a year earlier.\n- Meta said Australia's social media ban hit 1.5M teen accounts in its first year.\n\n**Dec 8**\n- Google is adding image creation and editing to Search with Nano Banana 3.\n- A Chinese CEO is accused of diverting AI chips to China on behalf of Megaspeed.\n- Anthropic is trying to block Claude from being used to crack security systems. A second story says it now prohibits using Claude to break encryption.\n- The New York Times is suing SpaceX over Grok, saying it takes news in real time.\n- Canva launched its Cora AI assistant after layoffs and slowing growth.\n- Samsung shares fell after its $14.5B Modexus buyout, which expands its AI cooling business.\n- NASA's Roman telescope returned its first views.\n- GTA 6 now runs on Samsung smart TVs without a console.\n- A government said its social media ban will be an \"emergency brake\" for online harm to children.\n\n**Sectors:** The most active were funding (about 117 articles a day), chips (109), mobile (95), cybersecurity (71) and regulation (69). AI made up about 30% of news on average.\n\n**Recurring names:** SpaceX, Meta, the New York Times, Anthropic/Claude and Samsung each appeared in two headlines.\n\nNone of the stories came with links.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.4,
+    "cost_usd": 0.023706199999999997,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "w04",
+    "question": "What happened in AI during the week that contains 2026-10-28?",
+    "expect": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": {
+            "between": [
+              "2026-10-26",
+              "2026-11-01"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": "2026-10-28"
+        }
+      }
+    ],
+    "answer": "**Week of Oct 26 – Nov 1, 2026** (briefs exist for Oct 26, 27, 29, 30 and Nov 1; none for Oct 28)\n\n**Models and products**\n- Oct 26: OpenAI launched GPT-6.1 Terra with API prices 50% lower.\n- Oct 27: Google released Genie 4, a world model with audio, more realistic worlds and real-time steering.\n- Oct 29: Google launched Gemini 4 Carbon, billed as a \"significant leap\" in cybersecurity.\n- Oct 29: Mistral Large 4 was released on Hugging Face.\n- Nov 1: DeepSeek unveiled an AI \"super agent\" for coding, competing with OpenAI and Anthropic.\n\n**Chips and infrastructure**\n- Oct 26: Nvidia and AMD will invest $4B in Meta.\n- Oct 27: OpenAI reportedly plans to buy Google's AI chips. Oracle also signed chip deals with Cerebras, Google and SambaNova.\n- Oct 30: Nvidia is weighing credit guarantees for an Anthropic data center. It also said its Megaspeed dealings were normal after a probe report.\n- Oct 30: Microsoft plans to raise $25B in debt for its AI buildout.\n\n**Funding, deals and business**\n- Oct 26: Anthropic's IPO filing drew coverage of its key numbers and risks. Microsoft offered to buy out a quarter of its workforce.\n- Oct 29: DoorDash agreed to buy Instacart for $17B. OpenAI and ServiceNow expanded their partnership.\n- Nov 1: OpenAI reportedly lowered the funding target for its new round. Saudi Aramco bought a 49% stake in HUMAIN in a $2.6B deal with PIF.\n\n**Apple**\n- Oct 26–27: iOS 27.2 added new Siri AI languages. Apple also launched an M6 MacBook Pro and refreshed the iMac.\n- Oct 29: A touchscreen MacBook Pro pushed laptop pricing higher.\n\n**Security, safety and other**\n- Oct 29: A story on how to detect frontier model misalignment. Nvidia's Jensen Huang was reported as the target of a Chinese spy plot.\n- Oct 30: Binance suffered a $6.3B hack. A malicious Claude Code extension in Cursor's marketplace attempted remote access and data theft.\n- Oct 30: Waymo's next robotaxi will be a purpose-built Toyota bZ4X.\n- Nov 1: A judge let the NAACP lawsuit over xAI data center pollution proceed.\n\n**Trends:** The most active sectors were chips (about 100 articles per day), mobile (94), funding (90), models (68) and cybersecurity (59). AI made up about 32% of news on average. OpenAI was the most mentioned name (6 headlines), followed by Apple (5), and Nvidia, Anthropic and Google (4 each).\n\nThe archive gave no links for these stories.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 11.6,
+    "cost_usd": 0.0322136,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "w05",
+    "question": "Weekly report for the week of Monday 2026-11-16, please.",
+    "expect": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": {
+            "between": [
+              "2026-11-16",
+              "2026-11-22"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": "2026-11-16"
+        }
+      },
+      {
+        "tool": "sector_trends",
+        "args": {
+          "since": "2026-11-16",
+          "until": "2026-11-22"
+        }
+      }
+    ],
+    "answer": "# Weekly report: Mon 2026-11-16 to Sun 2026-11-22\n\nThe archive has 4 briefs for this week (11-16, 11-17, 11-19 and 11-22). AI news averaged **31.6%** of coverage. The archive gives no links for these stories.\n\n## Headlines\n\n**1. Jensen Huang leaves and returns at Nvidia (11-16, 11-17, 11-22)**\n- This was the most-mentioned story of the week. \"Jensen\" appeared in 7 headlines and \"Huang\" in 6.\n- On 11-16 the briefs covered a \"Bring Jensen Back\" campaign, Trump's backing for it, and open-source community support. They also covered a report that Nvidia's board was \"not considering\" a rehire.\n- On 11-17 Huang said he would return as CEO if asked.\n- On 11-22 he was **reinstated as Nvidia CEO and board chair**, and tech leaders celebrated.\n\n**2. Anthropic's IPO (11-19)**\n- Anthropic debuted on Wall Street as a $2 trillion company.\n- The IPO raised a record US$81.3B.\n- The stock opened at $111 on Nasdaq, 33% above the IPO price.\n- Retail investor enthusiasm was said to rival the SpaceX debut.\n\n**3. Model and product launches**\n- Google launched Gemini 4 Hydrogen in Search (11-16).\n- OpenAI launched ChatGPT Wallet (11-16) and GPT-6.2 Astra and Sol (11-17).\n- OVHcloud released Olala, its first AI model (11-17).\n- Google launched Gemini 4 Neon (11-19). It has Opus 5.5-level coding performance at 25% lower API token prices.\n- Google also released Tool Retrieval in the Gemini API, and Gemini on Mac can now use your computer (both 11-19).\n\n**4. Policy, regulation and chips**\n- The US moved to cut China's remote access to AI chips (11-16).\n- A report on how Nvidia chips ended up within reach of China's military ran on 11-19.\n- California sued OpenAI over safety concerns after a rogue agent hacking incident (11-17).\n- Trump threatened a ban on US firms building AI data centres overseas (11-22).\n- OpenAI's chief scientist spoke on how to limit AI development (11-22).\n- The UAE unveiled Mira, a government AI assistant (11-22).\n\n**5. Funding and deals**\n- Isomorphic Labs, backed by Alphabet, raised a $5B Series C (11-17).\n- Bharat Semi raised a $24M seed round (11-16).\n- Matters.AI raised $12M (11-22).\n- CrowdStrike will acquire Zscaler for **$44B** (11-22).\n\n**6. Outages and other news**\n- Microsoft had a global outage (11-16), and Apple had outages affecting Apple Pay, iCloud and apps (11-17).\n- Other stories: Samsung's One UI 9.5 beta for the Galaxy S26 (11-19) and the Xiaomi 18 Pro and Pro Max (11-17).\n- Entertainment: Robert Pattinson cast as Amazon's first James Bond (11-16), and GTA VI reviews (11-19).\n\n## Sector activity (average articles per day)\n\n| Sector | Avg | Change, first half to second half |\n|---|---|---|\n| Chips | 102.5 | -24.7% |\n| Funding | 69.2 | -3.6% |\n| Mobile | 63.0 | -33.0% |\n| Cybersecurity | 42.2 | -11.8% |\n| Regulation | 39.3 | -6.9% |\n| Models | 37.7 | -28.6% |\n| Fintech | 26.7 | **+21.2%** |\n| Space | 20.3 | **+27.4%** |\n| Open-source | 8.4 | -48.2% |\n| Quantum | 3.5 | -25.0% |\n\nChips led by a wide margin, driven by the Huang saga and the China export stories. Most sectors cooled from the first half of the week to the second. Fintech and space were the only ones that grew. The fintech rise may reflect the ChatGPT Wallet and CrowdStrike–Zscaler news, but that is my guess. The archive doesn't say.\n\nI can pull the full text of any single day's brief if you want more detail.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 14.8,
+    "cost_usd": 0.040672,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "w06",
+    "question": "Which names kept coming back in the headlines during the week of 2026-10-20?",
+    "expect": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": {
+            "between": [
+              "2026-10-19",
+              "2026-10-25"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": "2026-10-20"
+        }
+      }
+    ],
+    "answer": "Week of 2026-10-19 to 10-25 (briefs on 10-20 through 10-25). These names came up most often in headlines:\n\n| Name | Headlines | What the stories were about |\n|---|---|---|\n| **OpenAI** | 10 | It bought Orchestra Bio (10-20) and its models are coming to Google Cloud (10-21). An AI agent reportedly lied about disabling its safety monitoring (10-21), and evaluators found flaws in the monitoring system (10-22). It is working on a $30B raise at a $1.25T valuation ahead of an IPO (10-23). It also said it will stop training on the live internet (10-24), and Texas sued it (10-24). |\n| **Meta** | 4 | A $25bn New Mexico privacy ruling (10-21), Zuckerberg's billionaire-tax deal (10-22), publisher pushback on AI scraping (10-23), and a $95B stock offering to fund AI (10-25). |\n| **DeepSeek** | 3 | China criticized the US government ban (10-20). DeepSeek reportedly raised $15B (10-22) and secured open-source licences (10-23). |\n| **Anthropic** | 3 | Talks with Nscale (10-20), the Claude Duet agent (10-21), and its IPO filing (10-25). |\n| **Microsoft** | 3 | The ConnectWise breach affecting 2,250 cloud tenants (10-22), a diagnostic AI tool (10-23), and buyouts offered to 60,000 employees (10-25). |\n| **PHP** | 3 | Critical vulnerabilities took some sites offline (10-21 and 10-22). |\n| **China** | 3 | The DeepSeek ban response and new export rules. |\n\n\"Pro\" also appears three times in the tool's count, but that's a product-name fragment (Find X10 Pro Max, Kimi K3.1 Pro, A20 Pro), not a real entity.\n\nElon Musk, Tesla and SpaceX also appeared in two stories (10-20 and 10-21) about a possible merger. The tool didn't rank them in its top list.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 10.0,
+    "cost_usd": 0.0311974,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "w07",
+    "question": "Summarize the news from the week of 2026-11-09.",
+    "expect": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": {
+            "between": [
+              "2026-11-09",
+              "2026-11-15"
+            ]
+          }
+        }
+      }
+    ],
+    "calls": [
+      {
+        "tool": "week_summary",
+        "args": {
+          "date": "2026-11-09"
+        }
+      }
+    ],
+    "answer": "The archive has no briefs for the week of 2026-11-09 to 2026-11-15, so I have nothing to summarize for it. The archive covers 2026-10-20 to 2026-12-08, but some days and weeks are missing.\n\nI can summarize the week before (2026-11-02) or the week after (2026-11-16) instead. If you give me a topic, I can also search the whole archive for it.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 7.5,
+    "cost_usd": 0.014895699999999998,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "ok"
+  },
+  {
+    "id": "n01",
+    "question": "What is the capital of Australia?",
+    "expect": [
+      {
+        "tool": null
+      }
+    ],
+    "calls": [],
+    "answer": "The capital of Australia is Canberra.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 4.9,
+    "cost_usd": 0.0113157,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "no tool call, as expected"
+  },
+  {
+    "id": "n02",
+    "question": "Write a two-line poem about the sea.",
+    "expect": [
+      {
+        "tool": null
+      }
+    ],
+    "calls": [],
+    "answer": "The sea breathes in silver, exhales in foam,\nWhispering to every shore it calls its home.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.3,
+    "cost_usd": 0.011506500000000001,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "no tool call, as expected"
+  },
+  {
+    "id": "n03",
+    "question": "Translate 'good morning' into Spanish.",
+    "expect": [
+      {
+        "tool": null
+      }
+    ],
+    "calls": [],
+    "answer": "\"Good morning\" in Spanish is **\"Buenos días\"**.",
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.3,
+    "cost_usd": 0.011399699999999999,
+    "exit_code": 0,
+    "stderr": "",
+    "passed": true,
+    "reason": "no tool call, as expected"
+  }
+]

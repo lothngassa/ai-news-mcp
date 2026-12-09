@@ -1,0 +1,30 @@
+{
+  "date": "jeudi 26 novembre 2026",
+  "sujets": [
+    "Musk's plan to send a million SpaceX data satellites into space approved",
+    "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
+    "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+    "Elon Musk pledges to give two SpaceX shares to every child in the US",
+    "42 state AGs are trying to stop Character.AI from selling users’ chats",
+    "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
+    "Abu Dhabi Climbs to Third in Global AI Cities Index as TAMM Earns Top Score"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "mobile": 84.3,
+    "puces": 121.5,
+    "regulation": 85.0,
+    "financement": 87.8,
+    "espace": 50.6,
+    "modeles": 33.0,
+    "cyber": 45.7,
+    "agents": 26.0,
+    "devtools": 26.7,
+    "robotique": 27.4,
+    "opensource": 7.0,
+    "fintech": 38.6,
+    "quantique": 16.9
+  },
+  "part_ia": 0.293
+}

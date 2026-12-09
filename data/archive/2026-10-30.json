@@ -1,0 +1,30 @@
+{
+  "date": "vendredi 30 octobre 2026",
+  "sujets": [
+    "Binance’s $6.3 Billion Hack Is Just the Start of a Risky New Era",
+    "Nvidia weighs credit guarantees for Anthropic data center",
+    "Nvidia says Megaspeed dealings were normal after probe report",
+    "Microsoft plans to raise $25 billion in debt as it pursues AI buildout",
+    "Malicious Claude Code extension in Cursor's marketplace attempted remote access and data theft",
+    "Waymo’s next robotaxi is a purpose-built Toyota bZ4X",
+    "Reddit is moving to “a logged-in-only experience,” CEO says"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "puces": 108.0,
+    "espace": 42.0,
+    "agents": 48.0,
+    "financement": 74.0,
+    "cyber": 88.0,
+    "fintech": 70.0,
+    "robotique": 60.0,
+    "regulation": 57.0,
+    "mobile": 80.0,
+    "quantique": 7.0,
+    "modeles": 66.0,
+    "devtools": 68.0,
+    "opensource": 18.0
+  },
+  "part_ia": 0.304
+}

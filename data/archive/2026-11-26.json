@@ -1,0 +1,30 @@
+{
+  "date": "vendredi 27 novembre 2026",
+  "sujets": [
+    "Nvidia hits pause on chip shipments to Southeast Asia",
+    "Japan's JERA aims to build Anthropic, Meta data centers near power plants",
+    "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
+    "Apple pulls MiniMax AI chatbot from App Store over child safety concerns",
+    "Jensen Huang’s back, but the chips are still down for SEA",
+    "Binance lifts withdrawal suspension after $6.3 billion crypto heist",
+    "Rockstar staff vote 75% against union recognition a week after GTA VI"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "puces": 96.0,
+    "mobile": 87.0,
+    "devtools": 35.0,
+    "regulation": 59.0,
+    "fintech": 46.0,
+    "modeles": 28.0,
+    "robotique": 36.0,
+    "cyber": 62.0,
+    "espace": 40.0,
+    "financement": 67.0,
+    "opensource": 5.0,
+    "agents": 24.0,
+    "quantique": 9.0
+  },
+  "part_ia": 0.246
+}

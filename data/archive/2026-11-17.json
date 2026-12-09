@@ -1,0 +1,30 @@
+{
+  "date": "mardi 17 novembre 2026",
+  "sujets": [
+    "California sues OpenAI over safety concerns after rogue agent hacking",
+    "Jensen Huang Says He Would Return as Nvidia CEO if Asked",
+    "Apple Addresses Outages Affecting Apple Pay, iCloud and Apps",
+    "Introducing GPT-6.2 Astra and Sol",
+    "Olala, le premier modèle d’IA de l’entreprise française OVHcloud",
+    "Xiaomi 18 Pro und Pro Max: Neue High-End-Modelle kosten ab 1400 Euro",
+    "Alphabet-backed Isomorphic Labs raises $5b series C"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "robotique": 43.9,
+    "regulation": 58.5,
+    "financement": 108.8,
+    "modeles": 67.7,
+    "espace": 24.7,
+    "agents": 40.2,
+    "puces": 175.6,
+    "cyber": 75.0,
+    "mobile": 128.9,
+    "opensource": 17.4,
+    "fintech": 35.7,
+    "devtools": 41.1,
+    "quantique": 6.4
+  },
+  "part_ia": 0.296
+}

@@ -1,0 +1,29 @@
+{
+  "date": "lundi 26 octobre 2026",
+  "sujets": [
+    "Apple unveils new iPad mini with OLED display and faster A20 Pro chip",
+    "Anthropic officially files for its public debut",
+    "Meta announces $95 billion stock offering to fund AI expansion",
+    "Microsoft offers buyouts to 60,000 employees",
+    "Sheikh Hamdan approves targets for Dubai's AI campus to attract 1,000 firms and create 5,000 jobs",
+    "Après la taxe de 3 euros, l’Europe impose de nouveaux frais sur les colis Temu et AliExpress"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "robotique": 15.6,
+    "financement": 43.9,
+    "puces": 43.3,
+    "regulation": 33.3,
+    "espace": 18.9,
+    "modeles": 31.1,
+    "cyber": 30.5,
+    "agents": 18.3,
+    "mobile": 64.4,
+    "opensource": 12.8,
+    "devtools": 20.0,
+    "fintech": 16.7,
+    "quantique": 2.8
+  },
+  "part_ia": 0.322
+}

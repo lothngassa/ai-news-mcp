@@ -1,0 +1,33 @@
+{
+  "date": "mercredi 9 décembre 2026",
+  "sujets": [
+    "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+    "Anthropic tries to block Claude AI from being used to crack security systems",
+    "New York Times sues SpaceX to stop Grok from stealing news in real time",
+    "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "Anthropic prohibits use of Claude to break encryption",
+    "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+    "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+    "GTA 6 agora roda em smart TVs da Samsung sem console",
+    "Social media ban will be 'emergency brake' for online harm to children, government says"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 90.2,
+    "espace": 34.2,
+    "regulation": 74.7,
+    "robotique": 23.0,
+    "agents": 39.8,
+    "puces": 100.8,
+    "cyber": 55.4,
+    "fintech": 52.9,
+    "modeles": 51.7,
+    "mobile": 84.0,
+    "devtools": 26.1,
+    "quantique": 13.7,
+    "opensource": 6.8
+  },
+  "part_ia": 0.318
+}

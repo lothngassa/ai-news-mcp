@@ -1,0 +1,31 @@
+{
+  "date": "mercredi 28 octobre 2026",
+  "sujets": [
+    "OpenAI plans to buy rival Google’s AI chips: report",
+    "Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering",
+    "Genie 4: A new generation of world simulation",
+    "Oracle accelerates AI chip diversification with Cerebras, Google, and SambaNova deals",
+    "Retell uses OpenAI models to help power 100M monthly calls",
+    "Jio shares surge 21% in market debut after blockbuster India IPO",
+    "Apple Creator Studio update adds MotionVFX to Final Cut, and AI to everywhere",
+    "Apple refreshes the iMac, entry-level MacBook Pro with the M6 chip"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 119.0,
+    "modeles": 76.0,
+    "puces": 141.0,
+    "agents": 43.0,
+    "cyber": 54.0,
+    "mobile": 110.0,
+    "robotique": 39.0,
+    "espace": 41.0,
+    "regulation": 70.0,
+    "devtools": 39.0,
+    "fintech": 36.0,
+    "opensource": 31.0,
+    "quantique": 5.0
+  },
+  "part_ia": 0.345
+}

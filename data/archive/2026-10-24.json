@@ -1,0 +1,28 @@
+{
+  "date": "dimanche 25 octobre 2026",
+  "sujets": [
+    "OpenAI says it will no longer train its AI models on the live internet, citing “significant risks”",
+    "China’s Moonshot AI unveils Kimi K3.1 Pro model",
+    "UK to invest £100m in 'world first' AI Biosecurity Lab",
+    "Texas demandó a OpenAI y a Sam Altman por presunto engaño sobre los riesgos de ChatGPT",
+    "Foldables: iPhone Duo, Galaxy Z Fold & Co. | c’t uplink"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "espace": 16.3,
+    "devtools": 24.9,
+    "mobile": 74.8,
+    "modeles": 36.1,
+    "agents": 6.9,
+    "puces": 36.1,
+    "robotique": 31.8,
+    "cyber": 33.5,
+    "quantique": 5.2,
+    "regulation": 18.9,
+    "fintech": 14.6,
+    "financement": 18.0,
+    "opensource": 18.0
+  },
+  "part_ia": 0.266
+}

@@ -1,0 +1,30 @@
+{
+  "date": "jeudi 29 octobre 2026",
+  "sujets": [
+    "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
+    "Apple’s touchscreen MacBook Pro pushes laptop pricing to a new extreme",
+    "How we detect frontier model misalignment",
+    "Nvidia Chief, Jensen Huang, Is Seen as Target of Chinese Spy Plot",
+    "DoorDash to Buy Instacart for $17 Billion, Uniting 2 Delivery Giants",
+    "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+    "OpenAI and ServiceNow expand partnership across enterprise workflows"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 102.9,
+    "cyber": 73.1,
+    "puces": 97.2,
+    "modeles": 87.3,
+    "agents": 34.8,
+    "fintech": 36.2,
+    "opensource": 26.3,
+    "devtools": 74.5,
+    "espace": 39.7,
+    "regulation": 62.4,
+    "mobile": 81.6,
+    "robotique": 29.8,
+    "quantique": 7.1
+  },
+  "part_ia": 0.305
+}

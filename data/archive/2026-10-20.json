@@ -1,0 +1,30 @@
+{
+  "date": "mercredi 21 octobre 2026",
+  "sujets": [
+    "China Criticizes U.S. Ban on DeepSeek A.I. in Government Systems",
+    "OpenAI acquires Orchestra Bio",
+    "Korean AI data centre firm Elice sinks 32% in a record-worst IPO debut",
+    "Saudis Aided Family of Engineer Accused of Bugging OpenAI, Prosecutors Say",
+    "Anthropic in talks with neocloud Nscale over second multibillion-dollar deal, source tells CNBC",
+    "Judge dismisses Sam Altman’s sister’s sexual abuse lawsuit",
+    "Elon Musk says Tesla-SpaceX merger being considered"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "financement": 109.0,
+    "espace": 51.0,
+    "opensource": 23.0,
+    "cyber": 64.0,
+    "modeles": 86.0,
+    "devtools": 38.0,
+    "puces": 110.0,
+    "robotique": 50.0,
+    "agents": 43.0,
+    "regulation": 78.0,
+    "mobile": 123.0,
+    "quantique": 13.0,
+    "fintech": 36.0
+  },
+  "part_ia": 0.327
+}

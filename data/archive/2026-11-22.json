@@ -1,0 +1,30 @@
+{
+  "date": "lundi 23 novembre 2026",
+  "sujets": [
+    "Jensen Huang reinstated as Nvidia CEO, board chair",
+    "OpenAI’s chief scientist has thoughts on how to limit AI development",
+    "Trump threatens ban on US firms building AI data centres overseas",
+    "UAE unveils government AI assistant called Mira to boost public services",
+    "Tech leaders are celebrating Jensen Huang’s return",
+    "CrowdStrike to acquire Zscaler for $44 billion",
+    "Indian data security startup Matters.AI raises $12m"
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "agents": 13.2,
+    "devtools": 13.5,
+    "cyber": 24.4,
+    "financement": 32.7,
+    "puces": 66.6,
+    "robotique": 16.9,
+    "mobile": 36.6,
+    "espace": 14.3,
+    "regulation": 21.5,
+    "modeles": 14.5,
+    "opensource": 5.7,
+    "quantique": 1.8,
+    "fintech": 18.9
+  },
+  "part_ia": 0.316
+}

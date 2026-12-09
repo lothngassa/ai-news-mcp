@@ -1,0 +1,30 @@
+{
+  "date": "mercredi 2 décembre 2026",
+  "sujets": [
+    "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "OpenAI and AWS expand partnership at re:Invent",
+    "Anthropic delays pretraining of its next models by at least 6 weeks",
+    "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+    "SpaceX eyes Q3 2027 for first orbital data center launches",
+    "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "We're rolling out a new model training control for Search Services History."
+  ],
+  "signal": "",
+  "these": "",
+  "secteurs": {
+    "puces": 56.6,
+    "modeles": 14.6,
+    "espace": 17.0,
+    "opensource": 10.4,
+    "robotique": 20.0,
+    "regulation": 27.4,
+    "agents": 11.6,
+    "financement": 43.2,
+    "mobile": 30.1,
+    "devtools": 14.6,
+    "fintech": 12.3,
+    "quantique": 6.9,
+    "cyber": 24.7
+  },
+  "part_ia": 0.351
+}
