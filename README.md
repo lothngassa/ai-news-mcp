@@ -1,10 +1,18 @@
 # ai-news-mcp
 
+[![CI](https://github.com/lothngassa/ai-news-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/lothngassa/ai-news-mcp/actions/workflows/ci.yml)
+![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB)
+![MCP](https://img.shields.io/badge/MCP-server-6E56CF)
+![Eval 40/40](https://img.shields.io/badge/eval-40%2F40%20correct%20tool%20calls-2EA043)
+![License MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+
 **Ask Claude about two months of AI news, and get answers backed by the daily briefs.**
 
 An MCP server that gives Claude (Desktop, Code, or any MCP client) safe, read-only access to the archive of a daily
 AI and tech news brief. The brief comes from a pipeline that reads 2,500+ articles from 140+ sources every evening
 and keeps the stories that matter. This server turns that archive into four tools Claude can call.
+
+<img src="docs/demo_card.png" alt="ai-news-mcp: Claude answers questions about two months of AI news by calling four read-only tools" width="100%">
 
 ```text
 You:     Which stories about Nvidia came up in November 2026?
@@ -107,6 +115,22 @@ The same pattern fits any business data you want Claude to query safely: a CRM, 
 catalogue, internal reports. Replace `archive.py` with a read-only client for your system, keep the validation and
 the typed outputs, write 30 to 50 real questions with the tool call you expect for each, and measure before you
 ship.
+
+## Project layout
+
+```text
+src/ai_news_mcp/
+  archive.py                       loads the daily briefs, search, trends, weekly bounds
+  server.py                        MCP server: 4 tools, 1 resource, 1 prompt, typed outputs, input validation
+data/archive/                      31 daily briefs (public headlines and sector statistics)
+evals/
+  questions.jsonl                  40 questions with the expected tool call, frozen before the first run
+  run_eval.py                      runs Claude on each question and grades the first tool call
+  results/                         two full runs, 40/40 each
+tests/test_server.py               20 offline tests through the MCP client
+docs/HOW_IT_WORKS_FR.md            code walkthrough (French)
+claude_desktop_config.example.json how to plug it into Claude Desktop
+```
 
 ## Data
 
