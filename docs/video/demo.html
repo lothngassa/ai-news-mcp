@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ai-news-mcp demo video</title>
+<!--
+  The demo video, as a page. window.render(t) draws the frame at time t (seconds), so render.js can capture
+  it frame by frame. Scene text comes from scenes.js, built from the real transcripts by build_scenes.py.
+  Fonts: render.js copies Inter and Sora next to this page (fonts/); without them the page falls back to Segoe UI.
+-->
+<style>
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin.woff2") format("woff2"); font-weight: 400 700; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-ext.woff2") format("woff2"); font-weight: 400 700;
+               unicode-range: U+0100-024F, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F; }
+  @font-face { font-family: "Sora"; src: url("fonts/sora-latin.woff2") format("woff2"); font-weight: 600 700; }
+
+  :root {
+    --bg: #0d1117; --panel: #161b22; --line: #30363d; --text: #e6edf3; --muted: #8b949e;
+    --accent: #d97757; --green: #7ee787; --green-bg: #0f1f17; --green-line: #1f6f43; --user: #1f2a37;
+    --amber: #e3b341;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); }
+  body { color: var(--text); font-family: Inter, "Segoe UI", system-ui, sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  .mono { font-family: "Cascadia Code", Consolas, monospace; }
+  .layer { position: absolute; inset: 0; opacity: 0; }
+  [data-in] { opacity: 0; }
+
+  /* ---------------------------------------------------------------- title and end cards */
+  .card { padding: 0 160px; display: flex; flex-direction: column; justify-content: center; }
+  .brand { font-family: Sora, Inter, sans-serif; font-weight: 700; letter-spacing: -1px; }
+  .brand i { font-style: normal; color: var(--accent); }
+  .t-name { font-size: 92px; margin-bottom: 30px; }
+  .t-head { font-size: 46px; font-weight: 600; line-height: 1.25; max-width: 1450px; margin-bottom: 30px; }
+  .t-sub { font-size: 30px; color: var(--muted); line-height: 1.45; max-width: 1450px; margin-bottom: 56px; }
+  .chips { display: flex; gap: 18px; }
+  .chip { font-size: 26px; color: var(--green); background: var(--green-bg); border: 1px solid var(--green-line);
+          border-radius: 12px; padding: 12px 22px; }
+  .rule { width: 72px; height: 4px; background: var(--accent); border-radius: 2px; margin-bottom: 34px; }
+
+  .e-name { font-size: 40px; margin-bottom: 56px; }
+  .stats { display: flex; gap: 28px; margin-bottom: 56px; }
+  .stat { flex: 1; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 34px 38px; }
+  .stat b { display: block; font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 72px;
+            letter-spacing: -1px; margin-bottom: 10px; }
+  .stat span { font-size: 27px; color: var(--muted); line-height: 1.35; }
+  .e-line { font-size: 30px; line-height: 1.45; max-width: 1500px; margin-bottom: 44px; }
+  .e-url { font-size: 34px; color: var(--accent); }
+
+  /* ---------------------------------------------------------------- scenes */
+  .scene { padding: 56px 88px 0; }
+  .top { display: flex; justify-content: space-between; align-items: center; height: 56px; margin-bottom: 30px; }
+  .top .brand { font-size: 30px; letter-spacing: -0.4px; }
+  .caption { font-size: 25px; color: var(--muted); }
+  .dots { display: flex; gap: 10px; margin-left: 28px; }
+  .dots span { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+  .dots span.on { background: var(--accent); }
+  .top-right { display: flex; align-items: center; }
+
+  .cols { display: grid; grid-template-columns: 1010px 1fr; gap: 52px; height: 836px; align-content: center;
+          padding-bottom: 40px; }
+  .nw { white-space: nowrap; }
+  .label { font-size: 19px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted);
+           margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+  .label .mark { width: 10px; height: 10px; border-radius: 3px; background: var(--accent); }
+  .q-wrap { display: flex; flex-direction: column; align-items: flex-end; margin-bottom: 30px; }
+  .q { background: var(--user); border: 1px solid var(--line); border-radius: 18px; padding: 22px 30px;
+       font-size: 31px; line-height: 1.4; max-width: 1010px; }
+  .a { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 26px 32px;
+       font-size: 27px; line-height: 1.46; }
+  .a > div { margin-bottom: 12px; }
+  .a > div:last-child { margin-bottom: 0; }
+  .a .li { padding-left: 30px; position: relative; margin-bottom: 6px; }
+  .a .li::before { content: ""; position: absolute; left: 8px; top: 17px; width: 7px; height: 7px;
+                   border-radius: 50%; background: var(--muted); }
+  .a .cut { color: var(--muted); line-height: 1; margin: -4px 0 8px; }
+  .a .li + div:not(.li):not(.cut) { margin-top: 10px; }
+  .a b { font-weight: 700; }
+
+  .side { display: flex; flex-direction: column; }
+  .call { font-size: 25px; color: var(--green); background: var(--green-bg); border: 1px solid var(--green-line);
+          border-radius: 14px; padding: 18px 24px; margin-bottom: 28px; line-height: 1.45; }
+  .call b { color: var(--text); font-weight: 600; }
+  .call .srv { display: block; font-size: 18px; color: var(--muted); margin-bottom: 6px; }
+  .none { font-size: 25px; color: var(--muted); background: var(--panel); border: 1px dashed var(--line);
+          border-radius: 14px; padding: 18px 24px; }
+  .out { font-size: 19px; line-height: 1.5; color: #c9d1d9; background: #0a0d12; border: 1px solid var(--line);
+         border-radius: 14px; padding: 20px 24px; white-space: pre-wrap; }
+  .out > div { text-indent: -4ch; }
+  .out.err { color: var(--amber); font-size: 22px; }
+  .out .k { color: #79c0ff; }
+  .out .s { color: #a5d6ff; }
+  .out .n { color: #f2cc60; }
+
+  .foot { position: absolute; left: 88px; right: 88px; bottom: 34px; display: flex; justify-content: space-between;
+          font-size: 19px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+
+<script src="scenes.js"></script>
+<script>
+const FADE = 0.6;               // seconds for a scene to fade in or out
+const ELEMENT = 0.7;            // seconds for one element to appear
+const TITLE = 7, END = 9;       // seconds
+
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const dates = s => s.replace(/(\d{4}-\d{2}-\d{2})/g, '<span class="nw">$1</span>');   // never break a date
+const md = s => dates(esc(s)).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+
+// Light JSON colouring for the tool output (keys, strings, numbers); the text itself is unchanged.
+function colour(text) {
+  return esc(text)
+    .replace(/("[^"\n]*")(\s*:)/g, '<span class="k">$1</span>$2')
+    .replace(/(:\s*)("[^"\n]*")/g, '$1<span class="s">$2</span>')
+    .replace(/(:\s*)(-?\d+(?:\.\d+)?|null)/g, '$1<span class="n">$2</span>');
+}
+
+// A long call wraps between arguments, never inside one. The text is unchanged.
+function callHtml(call) {
+  const open = call.indexOf("(");
+  const args = esc(call.slice(open)).split(/(?<=,) (?=\w+=)/).map(a => `<span class="nw">${a}</span>`).join(" ");
+  return `<b>${esc(call.slice(0, open))}</b>${args}`;
+}
+
+// Tool output, line by line, with a hanging indent so wrapped lines stay inside their block.
+function outputHtml(text) {
+  return text.split("\n").map(line => {
+    const lead = line.length - line.trimStart().length;
+    return `<div style="padding-left:${lead + 4}ch">${colour(line.trimStart())}</div>`;
+  }).join("");
+}
+
+// ---------------------------------------------------------------------------------------------- build the DOM
+const stage = document.getElementById("stage");
+const timeline = [];           // {el, start, end} for every layer
+let clock = 0;
+
+function addLayer(html, duration) {
+  const el = document.createElement("div");
+  el.className = "layer";
+  el.innerHTML = html;
+  stage.appendChild(el);
+  timeline.push({ el, start: clock, end: clock + duration });
+  clock += duration;
+  return el;
+}
+
+addLayer(`
+  <div class="layer card" style="opacity:1">
+    <div class="brand t-name" data-in="0.3">ai-news-mcp</div>
+    <div class="rule" data-in="0.6"></div>
+    <div class="t-head" data-in="0.9">Ask Claude about two months of AI news, and get answers backed by the daily briefs.</div>
+    <div class="t-sub" data-in="1.8">An MCP server that gives Claude (Desktop, Code, or any MCP client) safe, read-only access to the archive of a daily AI and tech news brief.</div>
+    <div class="chips mono" data-in="3.0">
+      <div class="chip">get_brief</div><div class="chip">search_stories</div>
+      <div class="chip">sector_trends</div><div class="chip">week_summary</div>
+    </div>
+  </div>`, TITLE);
+
+SCENES.forEach((s, i) => {
+  const dots = SCENES.map((_, j) => `<span class="${j === i ? "on" : ""}"></span>`).join("");
+  const tCall = 2.2, tOut = 3.6, tAns = s.call ? 5.4 : 3.0;
+  const answer = s.answer.map((b, j) => {
+    const cls = b.kind === "li" ? "li" : b.kind === "cut" ? "cut" : "";
+    return `<div class="${cls}" data-in="${(tAns + 0.5 + j * 0.35).toFixed(2)}">${md(b.text)}</div>`;
+  }).join("");
+  const side = s.call
+    ? `<div data-in="${tCall}">
+         <div class="label">MCP tool call</div>
+         <div class="call mono"><span class="srv">server: ${esc(s.server)}</span>${callHtml(s.call)}</div>
+       </div>
+       <div data-in="${tOut}">
+         <div class="label">Tool output</div>
+         <div class="out mono${s.error ? " err" : ""}">${s.error ? dates(esc(s.output)) : outputHtml(s.output)}</div>
+       </div>`
+    : `<div data-in="${tCall}">
+         <div class="label">MCP tool call</div>
+         <div class="none">No tool call</div>
+       </div>`;
+  addLayer(`
+    <div class="layer scene" style="opacity:1">
+      <div class="top">
+        <div class="brand">ai-news-mcp</div>
+        <div class="top-right"><div class="caption">${esc(s.caption)}</div><div class="dots">${dots}</div></div>
+      </div>
+      <div class="cols">
+        <div>
+          <div class="q-wrap" data-in="0.5">
+            <div class="label">You</div>
+            <div class="q">${esc(s.question)}</div>
+          </div>
+          <div data-in="${tAns}">
+            <div class="label"><span class="mark"></span>Claude</div>
+            <div class="a">${answer}</div>
+          </div>
+        </div>
+        <div class="side">${side}</div>
+      </div>
+      <div class="foot">
+        <div>${esc(s.model)} &middot; Claude Code CLI &middot; this MCP server as the only tool source</div>
+        <div class="mono">docs/video/${esc(s.transcript)}</div>
+      </div>
+    </div>`, s.duration);
+});
+
+addLayer(`
+  <div class="layer card" style="opacity:1">
+    <div class="brand e-name" data-in="0.3">ai-news-mcp</div>
+    <div class="stats">
+      <div class="stat" data-in="0.7"><b>40/40</b><span>correct first tool calls on 40 questions, in two runs</span></div>
+      <div class="stat" data-in="1.1"><b>20</b><span>unit tests</span></div>
+      <div class="stat" data-in="1.5"><b>Read-only</b><span>by construction</span></div>
+    </div>
+    <div class="e-line" data-in="2.6">The same pattern fits any business data you want Claude to query safely: a CRM, a ticketing system, a product catalogue, internal reports.</div>
+    <div class="e-url mono" data-in="3.6">github.com/lothngassa/ai-news-mcp</div>
+  </div>`, END);
+
+window.DURATION = clock;
+
+// ---------------------------------------------------------------------------------------------- draw a frame
+const ease = x => (x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3));
+const parts = timeline.map(l => ({ ...l, items: [...l.el.querySelectorAll("[data-in]")].map(el => ({
+  el, at: parseFloat(el.dataset.in) })) }));
+
+window.render = function (t) {
+  const state = [];
+  const last = parts.length - 1;
+  parts.forEach((p, i) => {
+    const local = t - p.start;
+    let o = 0;
+    if (local >= 0 && local < p.end - p.start) {
+      const fadeIn = i === 0 ? 1 : ease(local / FADE);
+      const fadeOut = i === last ? 1 : ease((p.end - p.start - local) / FADE);
+      o = Math.min(fadeIn, fadeOut);
+    }
+    p.el.style.opacity = o.toFixed(3);
+    state.push(o.toFixed(3));
+    if (o === 0) return;
+    for (const it of p.items) {
+      const e = ease((local - it.at) / ELEMENT);
+      it.el.style.opacity = e.toFixed(3);
+      it.el.style.transform = `translateY(${((1 - e) * 16).toFixed(1)}px)`;
+      state.push(e.toFixed(3));
+    }
+  });
+  return state.join(",");   // same string = same picture: render.js reuses the previous frame
+};
+
+window.render(Number(new URLSearchParams(location.search).get("t") || 0));
+</script>
+</body>
+</html>

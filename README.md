@@ -14,6 +14,8 @@ and keeps the stories that matter. This server turns that archive into four tool
 
 <img src="docs/demo_card.png" alt="ai-news-mcp: Claude answers questions about two months of AI news by calling four read-only tools" width="100%">
 
+**Demo video (84 s, four real Claude sessions):** [docs/video/ai-news-mcp-demo.mp4](docs/video/ai-news-mcp-demo.mp4). Every word on screen comes from the transcripts in [docs/video/transcripts/](docs/video/transcripts/).
+
 ```text
 You:     Which stories about Nvidia came up in November 2026?
 Claude:  -> search_stories(query="Nvidia", since="2026-11-01", until="2026-11-30")
